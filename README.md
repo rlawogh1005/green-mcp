@@ -35,6 +35,36 @@ Then ask your agent to measure or compare energy/tokens of a command. See
 `measure_energy` · `compare_energy` · `measure_tokens` · `compare_tokens` ·
 `verify_equivalence` · `energy_backend_info`
 
+## Requirements (what each part needs to actually work)
+
+**No server to host.** green-mcp is not a web service — your IDE launches it as a local stdio
+subprocess. There's no cloud, no account, and no LLM key needed for the measurement server itself.
+
+| To run the server | Python 3.10+, `pip install green-mcp`. That's it — tools mount immediately. |
+|---|---|
+
+**Energy axis** — needs a power-sensor backend on the host (the largest prerequisite):
+
+- **Windows + AMD** → install **AMD uProf** separately (driver-based; admin to install). Not bundled.
+- **Linux** → reads `/sys/class/powercap` (RAPL); no extra install, but `energy_uj` is root-only on
+  some distros.
+- **macOS** → uses the built-in `powermetrics`, which requires **root / passwordless sudo**.
+- **No reachable sensor** (a VM, a container, a locked-down machine) → energy tools report
+  `energy_available: false` and refuse to estimate. **Energy generally does NOT work in Docker/CI** —
+  containers and VMs have no power-sensor passthrough. Use the token axis there.
+- The measured command runs **locally** (arbitrary commands → use in a trusted environment only).
+
+**Token axis** — no special hardware, works anywhere, **but**:
+
+- The target program must read its LLM endpoint from an **env var** (`ANTHROPIC_BASE_URL`,
+  `OPENAI_BASE_URL`, …) so we can route it through the counting proxy. A hardcoded endpoint won't be
+  measured (reports 0 calls).
+- Measuring runs the target's **real LLM calls** — the proxy forwards to the real provider, so the
+  target's API key is billed as usual, and network access to the provider is required.
+
+**Bundled agent** (optional) — `pip install green-mcp[agent]` adds the Claude Agent SDK and needs
+**Anthropic credentials**. The MCP server alone needs none.
+
 ## Honest scope
 
 - Energy is **CPU package energy** (+DRAM on RAPL) — not carbon, not whole-system.

@@ -1,5 +1,5 @@
 {
-  "//": "Claude Code — copy into your project's .mcp.json (or merge the 'green' entry). After install: `pipx install green-agent` (or `pip install green-agent`).",
+  "//": "Claude Code — copy into your project's .mcp.json (or merge the 'green' entry). After install: `pipx install green-mcp` (or `pip install green-mcp`).",
   "mcpServers": {
     "green": {
       "command": "green-mcp"

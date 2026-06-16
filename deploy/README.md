@@ -7,15 +7,30 @@ The kit has two parts (see North Star / DEC-016):
 1. **Green MCP server** — the measuring hands. Standalone, stdlib + `mcp` only (no Claude Agent SDK).
 2. **Green.md + green/** — the knowledge: how to diagnose energy/token waste and refactor with proof.
 
+## 0. Requirements
+
+**No server to host** — your IDE launches `green-mcp` as a local stdio subprocess. No cloud, no
+account, no LLM key for the server itself.
+
+- **Always:** Python 3.10+.
+- **Energy tools** need a power-sensor backend on the host: Windows+AMD → install **AMD uProf**
+  (separate, driver-based, admin to install); Linux → `/sys/class/powercap` (RAPL; root-only on some
+  distros); macOS → built-in `powermetrics` (**needs root/sudo**). In a **VM/container (Docker/CI)**
+  there's no sensor passthrough → energy is unavailable; the token axis still works.
+- **Token tools** need the target program to read its LLM endpoint from an env var
+  (`ANTHROPIC_BASE_URL` / `OPENAI_BASE_URL` / …) so it routes through the proxy — and they trigger
+  the target's **real, billed** API calls.
+- **Bundled agent** (optional `[agent]` extra) needs Anthropic credentials; the server does not.
+
 ## 1. Install the server
 
 ```sh
-pipx install green-agent       # recommended (isolated); provides the `green-mcp` command
-# or:  pip install green-agent
+pipx install green-mcp          # recommended (isolated); provides the `green-mcp` command
+# or:  pip install green-mcp
 ```
 
 This installs **only** the MCP server's deps (`mcp`). The bundled agent (Claude Agent SDK) is the
-optional `green-agent[agent]` extra — you do NOT need it to mount the tools in an IDE.
+optional `green-mcp[agent]` extra — you do NOT need it to mount the tools in an IDE.
 
 Verify: `green-mcp` should start a stdio MCP server (Ctrl-C to exit).
 

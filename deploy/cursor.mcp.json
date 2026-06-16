@@ -1,5 +1,5 @@
 {
-  "//": "Cursor — copy into .cursor/mcp.json (project) or ~/.cursor/mcp.json (global). Requires `green-mcp` on PATH (pipx install green-agent).",
+  "//": "Cursor — copy into .cursor/mcp.json (project) or ~/.cursor/mcp.json (global). Requires `green-mcp` on PATH (pipx install green-mcp).",
   "mcpServers": {
     "green": {
       "command": "green-mcp",
