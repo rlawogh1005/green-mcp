@@ -1,0 +1,65 @@
+﻿**********************
+Windows PowerShell 기록 시작
+시작 시간: 20260612080533
+사용자 이름: DESKTOP-C5DIFEB\jaehokim
+RunAs 사용자: DESKTOP-C5DIFEB\jaehokim
+구성 이름: 
+Machine: DESKTOP-C5DIFEB (Microsoft Windows NT 10.0.26200.0)
+호스트 응용 프로그램: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File c:\Users\jaehokim\workspace\Green Agent\spike\run_spike_load.ps1
+프로세스 ID: 23544
+PSVersion: 5.1.26100.8655
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8655
+BuildVersion: 10.0.26100.8655
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+기록이 시작되었습니다. 출력 파일은 C:\Users\jaehokim\workspace\Green Agent\spike\results\spike_load_log.txt입니다.
+LHM load run 1...
+Power sensors: Package, Core #1 (SMU), Core #2 (SMU), Core #3 (SMU), Core #4 (SMU), Core #5 (SMU), Core #6 (SMU), Core #
+7 (SMU), Core #8 (SMU)
+Wrote 2826 samples to C:\Users\jaehokim\workspace\Green Agent\spike\results\lhm_load_1.csv
+WORKLOAD_DONE iterations=500000000 elapsed_s=35.606 checksum=41
+LHM load run 2...
+Power sensors: Package, Core #1 (SMU), Core #2 (SMU), Core #3 (SMU), Core #4 (SMU), Core #5 (SMU), Core #6 (SMU), Core #
+7 (SMU), Core #8 (SMU)
+Wrote 2511 samples to C:\Users\jaehokim\workspace\Green Agent\spike\results\lhm_load_2.csv
+WORKLOAD_DONE iterations=500000000 elapsed_s=31.626 checksum=41
+LHM load run 3...
+Power sensors: Package, Core #1 (SMU), Core #2 (SMU), Core #3 (SMU), Core #4 (SMU), Core #5 (SMU), Core #6 (SMU), Core #
+7 (SMU), Core #8 (SMU)
+Wrote 2493 samples to C:\Users\jaehokim\workspace\Green Agent\spike\results\lhm_load_3.csv
+WORKLOAD_DONE iterations=500000000 elapsed_s=31.219 checksum=41
+uProf load run 1...
+Profiling started...
+WORKLOAD_DONE iterations=500000000 elapsed_s=31.125 checksum=41
+Profile Elapse Time in ms: 28808
+Profile finished
+Generated data files path: C:\Users\jaehokim\workspace\Green Agent\spike\results\uprof_load_1\AMDuProf-python-Timechart_
+Jun-12-2026_08-07-15
+Live Profile Output file : C:\Users\jaehokim\workspace\Green Agent\spike\results\uprof_load_1\AMDuProf-python-Timechart_
+Jun-12-2026_08-07-15\timechart.csv
+uProf load run 2...
+Profiling started...
+WORKLOAD_DONE iterations=500000000 elapsed_s=31.041 checksum=41
+Profile Elapse Time in ms: 28813
+Profile finished
+Generated data files path: C:\Users\jaehokim\workspace\Green Agent\spike\results\uprof_load_2\AMDuProf-python-Timechart_
+Jun-12-2026_08-07-47
+Live Profile Output file : C:\Users\jaehokim\workspace\Green Agent\spike\results\uprof_load_2\AMDuProf-python-Timechart_
+Jun-12-2026_08-07-47\timechart.csv
+uProf load run 3...
+Profiling started...
+WORKLOAD_DONE iterations=500000000 elapsed_s=30.717 checksum=41
+Profile Elapse Time in ms: 28449
+Profile finished
+Generated data files path: C:\Users\jaehokim\workspace\Green Agent\spike\results\uprof_load_3\AMDuProf-python-Timechart_
+Jun-12-2026_08-08-19
+Live Profile Output file : C:\Users\jaehokim\workspace\Green Agent\spike\results\uprof_load_3\AMDuProf-python-Timechart_
+Jun-12-2026_08-08-19\timechart.csv
+**********************
+Windows PowerShell 기록 끝
+종료 시간: 20260612080850
+**********************

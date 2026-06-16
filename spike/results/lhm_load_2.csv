@@ -1,0 +1,2512 @@
+﻿t_ms,sensor,watts
+41,Package,0
+41,Core #1 (SMU),0
+41,Core #2 (SMU),0
+41,Core #3 (SMU),0
+41,Core #4 (SMU),0
+41,Core #5 (SMU),0
+41,Core #6 (SMU),0
+41,Core #7 (SMU),0
+41,Core #8 (SMU),0
+192,Package,0
+192,Core #1 (SMU),0
+192,Core #2 (SMU),0
+192,Core #3 (SMU),0
+192,Core #4 (SMU),0
+192,Core #5 (SMU),0
+192,Core #6 (SMU),0
+192,Core #7 (SMU),0
+192,Core #8 (SMU),0
+304,Package,0
+304,Core #1 (SMU),0
+304,Core #2 (SMU),0
+304,Core #3 (SMU),0
+304,Core #4 (SMU),0
+304,Core #5 (SMU),0
+304,Core #6 (SMU),0
+304,Core #7 (SMU),0
+304,Core #8 (SMU),0
+409,Package,0
+409,Core #1 (SMU),0
+409,Core #2 (SMU),0
+409,Core #3 (SMU),0
+409,Core #4 (SMU),0
+409,Core #5 (SMU),0
+409,Core #6 (SMU),0
+409,Core #7 (SMU),0
+409,Core #8 (SMU),0
+527,Package,0
+527,Core #1 (SMU),0
+527,Core #2 (SMU),0
+527,Core #3 (SMU),0
+527,Core #4 (SMU),0
+527,Core #5 (SMU),0
+527,Core #6 (SMU),0
+527,Core #7 (SMU),0
+527,Core #8 (SMU),0
+628,Package,0
+628,Core #1 (SMU),0
+628,Core #2 (SMU),0
+628,Core #3 (SMU),0
+628,Core #4 (SMU),0
+628,Core #5 (SMU),0
+628,Core #6 (SMU),0
+628,Core #7 (SMU),0
+628,Core #8 (SMU),0
+737,Package,0
+737,Core #1 (SMU),0
+737,Core #2 (SMU),0
+737,Core #3 (SMU),0
+737,Core #4 (SMU),0
+737,Core #5 (SMU),0
+737,Core #6 (SMU),0
+737,Core #7 (SMU),0
+737,Core #8 (SMU),0
+847,Package,0
+847,Core #1 (SMU),0
+847,Core #2 (SMU),0
+847,Core #3 (SMU),0
+847,Core #4 (SMU),0
+847,Core #5 (SMU),0
+847,Core #6 (SMU),0
+847,Core #7 (SMU),0
+847,Core #8 (SMU),0
+959,Package,0
+959,Core #1 (SMU),0
+959,Core #2 (SMU),0
+959,Core #3 (SMU),0
+959,Core #4 (SMU),0
+959,Core #5 (SMU),0
+959,Core #6 (SMU),0
+959,Core #7 (SMU),0
+959,Core #8 (SMU),0
+1064,Package,0
+1064,Core #1 (SMU),0
+1064,Core #2 (SMU),0
+1064,Core #3 (SMU),0
+1064,Core #4 (SMU),0
+1064,Core #5 (SMU),0
+1064,Core #6 (SMU),0
+1064,Core #7 (SMU),0
+1064,Core #8 (SMU),0
+1182,Package,0
+1182,Core #1 (SMU),0
+1182,Core #2 (SMU),0
+1182,Core #3 (SMU),0
+1182,Core #4 (SMU),0
+1182,Core #5 (SMU),0
+1182,Core #6 (SMU),0
+1182,Core #7 (SMU),0
+1182,Core #8 (SMU),0
+1287,Package,0
+1287,Core #1 (SMU),0
+1287,Core #2 (SMU),0
+1287,Core #3 (SMU),0
+1287,Core #4 (SMU),0
+1287,Core #5 (SMU),0
+1287,Core #6 (SMU),0
+1287,Core #7 (SMU),0
+1287,Core #8 (SMU),0
+1403,Package,0
+1403,Core #1 (SMU),0
+1403,Core #2 (SMU),0
+1403,Core #3 (SMU),0
+1403,Core #4 (SMU),0
+1403,Core #5 (SMU),0
+1403,Core #6 (SMU),0
+1403,Core #7 (SMU),0
+1403,Core #8 (SMU),0
+1554,Package,0
+1554,Core #1 (SMU),0
+1554,Core #2 (SMU),0
+1554,Core #3 (SMU),0
+1554,Core #4 (SMU),0
+1554,Core #5 (SMU),0
+1554,Core #6 (SMU),0
+1554,Core #7 (SMU),0
+1554,Core #8 (SMU),0
+1661,Package,0
+1661,Core #1 (SMU),0
+1661,Core #2 (SMU),0
+1661,Core #3 (SMU),0
+1661,Core #4 (SMU),0
+1661,Core #5 (SMU),0
+1661,Core #6 (SMU),0
+1661,Core #7 (SMU),0
+1661,Core #8 (SMU),0
+1791,Package,0
+1791,Core #1 (SMU),0
+1791,Core #2 (SMU),0
+1791,Core #3 (SMU),0
+1791,Core #4 (SMU),0
+1791,Core #5 (SMU),0
+1791,Core #6 (SMU),0
+1791,Core #7 (SMU),0
+1791,Core #8 (SMU),0
+1902,Package,0
+1902,Core #1 (SMU),0
+1902,Core #2 (SMU),0
+1902,Core #3 (SMU),0
+1902,Core #4 (SMU),0
+1902,Core #5 (SMU),0
+1902,Core #6 (SMU),0
+1902,Core #7 (SMU),0
+1902,Core #8 (SMU),0
+2012,Package,0
+2012,Core #1 (SMU),0
+2012,Core #2 (SMU),0
+2012,Core #3 (SMU),0
+2012,Core #4 (SMU),0
+2012,Core #5 (SMU),0
+2012,Core #6 (SMU),0
+2012,Core #7 (SMU),0
+2012,Core #8 (SMU),0
+2123,Package,0
+2123,Core #1 (SMU),0
+2123,Core #2 (SMU),0
+2123,Core #3 (SMU),0
+2123,Core #4 (SMU),0
+2123,Core #5 (SMU),0
+2123,Core #6 (SMU),0
+2123,Core #7 (SMU),0
+2123,Core #8 (SMU),0
+2240,Package,0
+2240,Core #1 (SMU),0
+2240,Core #2 (SMU),0
+2240,Core #3 (SMU),0
+2240,Core #4 (SMU),0
+2240,Core #5 (SMU),0
+2240,Core #6 (SMU),0
+2240,Core #7 (SMU),0
+2240,Core #8 (SMU),0
+2347,Package,0
+2347,Core #1 (SMU),0
+2347,Core #2 (SMU),0
+2347,Core #3 (SMU),0
+2347,Core #4 (SMU),0
+2347,Core #5 (SMU),0
+2347,Core #6 (SMU),0
+2347,Core #7 (SMU),0
+2347,Core #8 (SMU),0
+2467,Package,0
+2467,Core #1 (SMU),0
+2467,Core #2 (SMU),0
+2467,Core #3 (SMU),0
+2467,Core #4 (SMU),0
+2467,Core #5 (SMU),0
+2467,Core #6 (SMU),0
+2467,Core #7 (SMU),0
+2467,Core #8 (SMU),0
+2585,Package,0
+2585,Core #1 (SMU),0
+2585,Core #2 (SMU),0
+2585,Core #3 (SMU),0
+2585,Core #4 (SMU),0
+2585,Core #5 (SMU),0
+2585,Core #6 (SMU),0
+2585,Core #7 (SMU),0
+2585,Core #8 (SMU),0
+2686,Package,0
+2686,Core #1 (SMU),0
+2686,Core #2 (SMU),0
+2686,Core #3 (SMU),0
+2686,Core #4 (SMU),0
+2686,Core #5 (SMU),0
+2686,Core #6 (SMU),0
+2686,Core #7 (SMU),0
+2686,Core #8 (SMU),0
+2804,Package,0
+2804,Core #1 (SMU),0
+2804,Core #2 (SMU),0
+2804,Core #3 (SMU),0
+2804,Core #4 (SMU),0
+2804,Core #5 (SMU),0
+2804,Core #6 (SMU),0
+2804,Core #7 (SMU),0
+2804,Core #8 (SMU),0
+2908,Package,0
+2908,Core #1 (SMU),0
+2908,Core #2 (SMU),0
+2908,Core #3 (SMU),0
+2908,Core #4 (SMU),0
+2908,Core #5 (SMU),0
+2908,Core #6 (SMU),0
+2908,Core #7 (SMU),0
+2908,Core #8 (SMU),0
+3032,Package,0
+3032,Core #1 (SMU),0
+3032,Core #2 (SMU),0
+3032,Core #3 (SMU),0
+3032,Core #4 (SMU),0
+3032,Core #5 (SMU),0
+3032,Core #6 (SMU),0
+3032,Core #7 (SMU),0
+3032,Core #8 (SMU),0
+3153,Package,0
+3153,Core #1 (SMU),0
+3153,Core #2 (SMU),0
+3153,Core #3 (SMU),0
+3153,Core #4 (SMU),0
+3153,Core #5 (SMU),0
+3153,Core #6 (SMU),0
+3153,Core #7 (SMU),0
+3153,Core #8 (SMU),0
+3273,Package,0
+3273,Core #1 (SMU),0
+3273,Core #2 (SMU),0
+3273,Core #3 (SMU),0
+3273,Core #4 (SMU),0
+3273,Core #5 (SMU),0
+3273,Core #6 (SMU),0
+3273,Core #7 (SMU),0
+3273,Core #8 (SMU),0
+3379,Package,0
+3379,Core #1 (SMU),0
+3379,Core #2 (SMU),0
+3379,Core #3 (SMU),0
+3379,Core #4 (SMU),0
+3379,Core #5 (SMU),0
+3379,Core #6 (SMU),0
+3379,Core #7 (SMU),0
+3379,Core #8 (SMU),0
+3493,Package,0
+3493,Core #1 (SMU),0
+3493,Core #2 (SMU),0
+3493,Core #3 (SMU),0
+3493,Core #4 (SMU),0
+3493,Core #5 (SMU),0
+3493,Core #6 (SMU),0
+3493,Core #7 (SMU),0
+3493,Core #8 (SMU),0
+3602,Package,0
+3602,Core #1 (SMU),0
+3602,Core #2 (SMU),0
+3602,Core #3 (SMU),0
+3602,Core #4 (SMU),0
+3602,Core #5 (SMU),0
+3602,Core #6 (SMU),0
+3602,Core #7 (SMU),0
+3602,Core #8 (SMU),0
+3716,Package,0
+3716,Core #1 (SMU),0
+3716,Core #2 (SMU),0
+3716,Core #3 (SMU),0
+3716,Core #4 (SMU),0
+3716,Core #5 (SMU),0
+3716,Core #6 (SMU),0
+3716,Core #7 (SMU),0
+3716,Core #8 (SMU),0
+3852,Package,0
+3852,Core #1 (SMU),0
+3852,Core #2 (SMU),0
+3852,Core #3 (SMU),0
+3852,Core #4 (SMU),0
+3852,Core #5 (SMU),0
+3852,Core #6 (SMU),0
+3852,Core #7 (SMU),0
+3852,Core #8 (SMU),0
+3958,Package,0
+3958,Core #1 (SMU),0
+3958,Core #2 (SMU),0
+3958,Core #3 (SMU),0
+3958,Core #4 (SMU),0
+3958,Core #5 (SMU),0
+3958,Core #6 (SMU),0
+3958,Core #7 (SMU),0
+3958,Core #8 (SMU),0
+4066,Package,0
+4066,Core #1 (SMU),0
+4066,Core #2 (SMU),0
+4066,Core #3 (SMU),0
+4066,Core #4 (SMU),0
+4066,Core #5 (SMU),0
+4066,Core #6 (SMU),0
+4066,Core #7 (SMU),0
+4066,Core #8 (SMU),0
+4172,Package,0
+4172,Core #1 (SMU),0
+4172,Core #2 (SMU),0
+4172,Core #3 (SMU),0
+4172,Core #4 (SMU),0
+4172,Core #5 (SMU),0
+4172,Core #6 (SMU),0
+4172,Core #7 (SMU),0
+4172,Core #8 (SMU),0
+4293,Package,0
+4293,Core #1 (SMU),0
+4293,Core #2 (SMU),0
+4293,Core #3 (SMU),0
+4293,Core #4 (SMU),0
+4293,Core #5 (SMU),0
+4293,Core #6 (SMU),0
+4293,Core #7 (SMU),0
+4293,Core #8 (SMU),0
+4398,Package,0
+4398,Core #1 (SMU),0
+4398,Core #2 (SMU),0
+4398,Core #3 (SMU),0
+4398,Core #4 (SMU),0
+4398,Core #5 (SMU),0
+4398,Core #6 (SMU),0
+4398,Core #7 (SMU),0
+4398,Core #8 (SMU),0
+4511,Package,0
+4511,Core #1 (SMU),0
+4511,Core #2 (SMU),0
+4511,Core #3 (SMU),0
+4511,Core #4 (SMU),0
+4511,Core #5 (SMU),0
+4511,Core #6 (SMU),0
+4511,Core #7 (SMU),0
+4511,Core #8 (SMU),0
+4625,Package,0
+4625,Core #1 (SMU),0
+4625,Core #2 (SMU),0
+4625,Core #3 (SMU),0
+4625,Core #4 (SMU),0
+4625,Core #5 (SMU),0
+4625,Core #6 (SMU),0
+4625,Core #7 (SMU),0
+4625,Core #8 (SMU),0
+4739,Package,0
+4739,Core #1 (SMU),0
+4739,Core #2 (SMU),0
+4739,Core #3 (SMU),0
+4739,Core #4 (SMU),0
+4739,Core #5 (SMU),0
+4739,Core #6 (SMU),0
+4739,Core #7 (SMU),0
+4739,Core #8 (SMU),0
+4856,Package,0
+4856,Core #1 (SMU),0
+4856,Core #2 (SMU),0
+4856,Core #3 (SMU),0
+4856,Core #4 (SMU),0
+4856,Core #5 (SMU),0
+4856,Core #6 (SMU),0
+4856,Core #7 (SMU),0
+4856,Core #8 (SMU),0
+4991,Package,0
+4991,Core #1 (SMU),0
+4991,Core #2 (SMU),0
+4991,Core #3 (SMU),0
+4991,Core #4 (SMU),0
+4991,Core #5 (SMU),0
+4991,Core #6 (SMU),0
+4991,Core #7 (SMU),0
+4991,Core #8 (SMU),0
+5106,Package,0
+5106,Core #1 (SMU),0
+5106,Core #2 (SMU),0
+5106,Core #3 (SMU),0
+5106,Core #4 (SMU),0
+5106,Core #5 (SMU),0
+5106,Core #6 (SMU),0
+5106,Core #7 (SMU),0
+5106,Core #8 (SMU),0
+5209,Package,0
+5209,Core #1 (SMU),0
+5209,Core #2 (SMU),0
+5209,Core #3 (SMU),0
+5209,Core #4 (SMU),0
+5209,Core #5 (SMU),0
+5209,Core #6 (SMU),0
+5209,Core #7 (SMU),0
+5209,Core #8 (SMU),0
+5335,Package,0
+5335,Core #1 (SMU),0
+5335,Core #2 (SMU),0
+5335,Core #3 (SMU),0
+5335,Core #4 (SMU),0
+5335,Core #5 (SMU),0
+5335,Core #6 (SMU),0
+5335,Core #7 (SMU),0
+5335,Core #8 (SMU),0
+5441,Package,0
+5441,Core #1 (SMU),0
+5441,Core #2 (SMU),0
+5441,Core #3 (SMU),0
+5441,Core #4 (SMU),0
+5441,Core #5 (SMU),0
+5441,Core #6 (SMU),0
+5441,Core #7 (SMU),0
+5441,Core #8 (SMU),0
+5548,Package,0
+5548,Core #1 (SMU),0
+5548,Core #2 (SMU),0
+5548,Core #3 (SMU),0
+5548,Core #4 (SMU),0
+5548,Core #5 (SMU),0
+5548,Core #6 (SMU),0
+5548,Core #7 (SMU),0
+5548,Core #8 (SMU),0
+5673,Package,0
+5673,Core #1 (SMU),0
+5673,Core #2 (SMU),0
+5673,Core #3 (SMU),0
+5673,Core #4 (SMU),0
+5673,Core #5 (SMU),0
+5673,Core #6 (SMU),0
+5673,Core #7 (SMU),0
+5673,Core #8 (SMU),0
+5783,Package,0
+5783,Core #1 (SMU),0
+5783,Core #2 (SMU),0
+5783,Core #3 (SMU),0
+5783,Core #4 (SMU),0
+5783,Core #5 (SMU),0
+5783,Core #6 (SMU),0
+5783,Core #7 (SMU),0
+5783,Core #8 (SMU),0
+5900,Package,0
+5900,Core #1 (SMU),0
+5900,Core #2 (SMU),0
+5900,Core #3 (SMU),0
+5900,Core #4 (SMU),0
+5900,Core #5 (SMU),0
+5900,Core #6 (SMU),0
+5900,Core #7 (SMU),0
+5900,Core #8 (SMU),0
+6003,Package,0
+6003,Core #1 (SMU),0
+6003,Core #2 (SMU),0
+6003,Core #3 (SMU),0
+6003,Core #4 (SMU),0
+6003,Core #5 (SMU),0
+6003,Core #6 (SMU),0
+6003,Core #7 (SMU),0
+6003,Core #8 (SMU),0
+6114,Package,0
+6114,Core #1 (SMU),0
+6114,Core #2 (SMU),0
+6114,Core #3 (SMU),0
+6114,Core #4 (SMU),0
+6114,Core #5 (SMU),0
+6114,Core #6 (SMU),0
+6114,Core #7 (SMU),0
+6114,Core #8 (SMU),0
+6225,Package,0
+6225,Core #1 (SMU),0
+6225,Core #2 (SMU),0
+6225,Core #3 (SMU),0
+6225,Core #4 (SMU),0
+6225,Core #5 (SMU),0
+6225,Core #6 (SMU),0
+6225,Core #7 (SMU),0
+6225,Core #8 (SMU),0
+6342,Package,0
+6342,Core #1 (SMU),0
+6342,Core #2 (SMU),0
+6342,Core #3 (SMU),0
+6342,Core #4 (SMU),0
+6342,Core #5 (SMU),0
+6342,Core #6 (SMU),0
+6342,Core #7 (SMU),0
+6342,Core #8 (SMU),0
+6456,Package,0
+6456,Core #1 (SMU),0
+6456,Core #2 (SMU),0
+6456,Core #3 (SMU),0
+6456,Core #4 (SMU),0
+6456,Core #5 (SMU),0
+6456,Core #6 (SMU),0
+6456,Core #7 (SMU),0
+6456,Core #8 (SMU),0
+6574,Package,0
+6574,Core #1 (SMU),0
+6574,Core #2 (SMU),0
+6574,Core #3 (SMU),0
+6574,Core #4 (SMU),0
+6574,Core #5 (SMU),0
+6574,Core #6 (SMU),0
+6574,Core #7 (SMU),0
+6574,Core #8 (SMU),0
+6676,Package,0
+6676,Core #1 (SMU),0
+6676,Core #2 (SMU),0
+6676,Core #3 (SMU),0
+6676,Core #4 (SMU),0
+6676,Core #5 (SMU),0
+6676,Core #6 (SMU),0
+6676,Core #7 (SMU),0
+6676,Core #8 (SMU),0
+6792,Package,0
+6792,Core #1 (SMU),0
+6792,Core #2 (SMU),0
+6792,Core #3 (SMU),0
+6792,Core #4 (SMU),0
+6792,Core #5 (SMU),0
+6792,Core #6 (SMU),0
+6792,Core #7 (SMU),0
+6792,Core #8 (SMU),0
+6893,Package,0
+6893,Core #1 (SMU),0
+6893,Core #2 (SMU),0
+6893,Core #3 (SMU),0
+6893,Core #4 (SMU),0
+6893,Core #5 (SMU),0
+6893,Core #6 (SMU),0
+6893,Core #7 (SMU),0
+6893,Core #8 (SMU),0
+7008,Package,0
+7008,Core #1 (SMU),0
+7008,Core #2 (SMU),0
+7008,Core #3 (SMU),0
+7008,Core #4 (SMU),0
+7008,Core #5 (SMU),0
+7008,Core #6 (SMU),0
+7008,Core #7 (SMU),0
+7008,Core #8 (SMU),0
+7117,Package,0
+7117,Core #1 (SMU),0
+7117,Core #2 (SMU),0
+7117,Core #3 (SMU),0
+7117,Core #4 (SMU),0
+7117,Core #5 (SMU),0
+7117,Core #6 (SMU),0
+7117,Core #7 (SMU),0
+7117,Core #8 (SMU),0
+7220,Package,0
+7220,Core #1 (SMU),0
+7220,Core #2 (SMU),0
+7220,Core #3 (SMU),0
+7220,Core #4 (SMU),0
+7220,Core #5 (SMU),0
+7220,Core #6 (SMU),0
+7220,Core #7 (SMU),0
+7220,Core #8 (SMU),0
+7331,Package,0
+7331,Core #1 (SMU),0
+7331,Core #2 (SMU),0
+7331,Core #3 (SMU),0
+7331,Core #4 (SMU),0
+7331,Core #5 (SMU),0
+7331,Core #6 (SMU),0
+7331,Core #7 (SMU),0
+7331,Core #8 (SMU),0
+7441,Package,0
+7441,Core #1 (SMU),0
+7441,Core #2 (SMU),0
+7441,Core #3 (SMU),0
+7441,Core #4 (SMU),0
+7441,Core #5 (SMU),0
+7441,Core #6 (SMU),0
+7441,Core #7 (SMU),0
+7441,Core #8 (SMU),0
+7561,Package,0
+7561,Core #1 (SMU),0
+7561,Core #2 (SMU),0
+7561,Core #3 (SMU),0
+7561,Core #4 (SMU),0
+7561,Core #5 (SMU),0
+7561,Core #6 (SMU),0
+7561,Core #7 (SMU),0
+7561,Core #8 (SMU),0
+7660,Package,0
+7660,Core #1 (SMU),0
+7660,Core #2 (SMU),0
+7660,Core #3 (SMU),0
+7660,Core #4 (SMU),0
+7660,Core #5 (SMU),0
+7660,Core #6 (SMU),0
+7660,Core #7 (SMU),0
+7660,Core #8 (SMU),0
+7763,Package,0
+7763,Core #1 (SMU),0
+7763,Core #2 (SMU),0
+7763,Core #3 (SMU),0
+7763,Core #4 (SMU),0
+7763,Core #5 (SMU),0
+7763,Core #6 (SMU),0
+7763,Core #7 (SMU),0
+7763,Core #8 (SMU),0
+7876,Package,0
+7876,Core #1 (SMU),0
+7876,Core #2 (SMU),0
+7876,Core #3 (SMU),0
+7876,Core #4 (SMU),0
+7876,Core #5 (SMU),0
+7876,Core #6 (SMU),0
+7876,Core #7 (SMU),0
+7876,Core #8 (SMU),0
+7992,Package,0
+7992,Core #1 (SMU),0
+7992,Core #2 (SMU),0
+7992,Core #3 (SMU),0
+7992,Core #4 (SMU),0
+7992,Core #5 (SMU),0
+7992,Core #6 (SMU),0
+7992,Core #7 (SMU),0
+7992,Core #8 (SMU),0
+8100,Package,0
+8100,Core #1 (SMU),0
+8100,Core #2 (SMU),0
+8100,Core #3 (SMU),0
+8100,Core #4 (SMU),0
+8100,Core #5 (SMU),0
+8100,Core #6 (SMU),0
+8100,Core #7 (SMU),0
+8100,Core #8 (SMU),0
+8233,Package,0
+8233,Core #1 (SMU),0
+8233,Core #2 (SMU),0
+8233,Core #3 (SMU),0
+8233,Core #4 (SMU),0
+8233,Core #5 (SMU),0
+8233,Core #6 (SMU),0
+8233,Core #7 (SMU),0
+8233,Core #8 (SMU),0
+8359,Package,0
+8359,Core #1 (SMU),0
+8359,Core #2 (SMU),0
+8359,Core #3 (SMU),0
+8359,Core #4 (SMU),0
+8359,Core #5 (SMU),0
+8359,Core #6 (SMU),0
+8359,Core #7 (SMU),0
+8359,Core #8 (SMU),0
+8479,Package,0
+8479,Core #1 (SMU),0
+8479,Core #2 (SMU),0
+8479,Core #3 (SMU),0
+8479,Core #4 (SMU),0
+8479,Core #5 (SMU),0
+8479,Core #6 (SMU),0
+8479,Core #7 (SMU),0
+8479,Core #8 (SMU),0
+8596,Package,0
+8596,Core #1 (SMU),0
+8596,Core #2 (SMU),0
+8596,Core #3 (SMU),0
+8596,Core #4 (SMU),0
+8596,Core #5 (SMU),0
+8596,Core #6 (SMU),0
+8596,Core #7 (SMU),0
+8596,Core #8 (SMU),0
+8704,Package,0
+8704,Core #1 (SMU),0
+8704,Core #2 (SMU),0
+8704,Core #3 (SMU),0
+8704,Core #4 (SMU),0
+8704,Core #5 (SMU),0
+8704,Core #6 (SMU),0
+8704,Core #7 (SMU),0
+8704,Core #8 (SMU),0
+8814,Package,0
+8814,Core #1 (SMU),0
+8814,Core #2 (SMU),0
+8814,Core #3 (SMU),0
+8814,Core #4 (SMU),0
+8814,Core #5 (SMU),0
+8814,Core #6 (SMU),0
+8814,Core #7 (SMU),0
+8814,Core #8 (SMU),0
+8932,Package,0
+8932,Core #1 (SMU),0
+8932,Core #2 (SMU),0
+8932,Core #3 (SMU),0
+8932,Core #4 (SMU),0
+8932,Core #5 (SMU),0
+8932,Core #6 (SMU),0
+8932,Core #7 (SMU),0
+8932,Core #8 (SMU),0
+9043,Package,0
+9043,Core #1 (SMU),0
+9043,Core #2 (SMU),0
+9043,Core #3 (SMU),0
+9043,Core #4 (SMU),0
+9043,Core #5 (SMU),0
+9043,Core #6 (SMU),0
+9043,Core #7 (SMU),0
+9043,Core #8 (SMU),0
+9149,Package,0
+9149,Core #1 (SMU),0
+9149,Core #2 (SMU),0
+9149,Core #3 (SMU),0
+9149,Core #4 (SMU),0
+9149,Core #5 (SMU),0
+9149,Core #6 (SMU),0
+9149,Core #7 (SMU),0
+9149,Core #8 (SMU),0
+9251,Package,0
+9251,Core #1 (SMU),0
+9251,Core #2 (SMU),0
+9251,Core #3 (SMU),0
+9251,Core #4 (SMU),0
+9251,Core #5 (SMU),0
+9251,Core #6 (SMU),0
+9251,Core #7 (SMU),0
+9251,Core #8 (SMU),0
+9371,Package,0
+9371,Core #1 (SMU),0
+9371,Core #2 (SMU),0
+9371,Core #3 (SMU),0
+9371,Core #4 (SMU),0
+9371,Core #5 (SMU),0
+9371,Core #6 (SMU),0
+9371,Core #7 (SMU),0
+9371,Core #8 (SMU),0
+9484,Package,0
+9484,Core #1 (SMU),0
+9484,Core #2 (SMU),0
+9484,Core #3 (SMU),0
+9484,Core #4 (SMU),0
+9484,Core #5 (SMU),0
+9484,Core #6 (SMU),0
+9484,Core #7 (SMU),0
+9484,Core #8 (SMU),0
+9597,Package,0
+9597,Core #1 (SMU),0
+9597,Core #2 (SMU),0
+9597,Core #3 (SMU),0
+9597,Core #4 (SMU),0
+9597,Core #5 (SMU),0
+9597,Core #6 (SMU),0
+9597,Core #7 (SMU),0
+9597,Core #8 (SMU),0
+9715,Package,0
+9715,Core #1 (SMU),0
+9715,Core #2 (SMU),0
+9715,Core #3 (SMU),0
+9715,Core #4 (SMU),0
+9715,Core #5 (SMU),0
+9715,Core #6 (SMU),0
+9715,Core #7 (SMU),0
+9715,Core #8 (SMU),0
+9826,Package,0
+9826,Core #1 (SMU),0
+9826,Core #2 (SMU),0
+9826,Core #3 (SMU),0
+9826,Core #4 (SMU),0
+9826,Core #5 (SMU),0
+9826,Core #6 (SMU),0
+9826,Core #7 (SMU),0
+9826,Core #8 (SMU),0
+9943,Package,0
+9943,Core #1 (SMU),0
+9943,Core #2 (SMU),0
+9943,Core #3 (SMU),0
+9943,Core #4 (SMU),0
+9943,Core #5 (SMU),0
+9943,Core #6 (SMU),0
+9943,Core #7 (SMU),0
+9943,Core #8 (SMU),0
+10054,Package,0
+10054,Core #1 (SMU),0
+10054,Core #2 (SMU),0
+10054,Core #3 (SMU),0
+10054,Core #4 (SMU),0
+10054,Core #5 (SMU),0
+10054,Core #6 (SMU),0
+10054,Core #7 (SMU),0
+10054,Core #8 (SMU),0
+10172,Package,0
+10172,Core #1 (SMU),0
+10172,Core #2 (SMU),0
+10172,Core #3 (SMU),0
+10172,Core #4 (SMU),0
+10172,Core #5 (SMU),0
+10172,Core #6 (SMU),0
+10172,Core #7 (SMU),0
+10172,Core #8 (SMU),0
+10295,Package,0
+10295,Core #1 (SMU),0
+10295,Core #2 (SMU),0
+10295,Core #3 (SMU),0
+10295,Core #4 (SMU),0
+10295,Core #5 (SMU),0
+10295,Core #6 (SMU),0
+10295,Core #7 (SMU),0
+10295,Core #8 (SMU),0
+10412,Package,0
+10412,Core #1 (SMU),0
+10412,Core #2 (SMU),0
+10412,Core #3 (SMU),0
+10412,Core #4 (SMU),0
+10412,Core #5 (SMU),0
+10412,Core #6 (SMU),0
+10412,Core #7 (SMU),0
+10412,Core #8 (SMU),0
+10520,Package,0
+10520,Core #1 (SMU),0
+10520,Core #2 (SMU),0
+10520,Core #3 (SMU),0
+10520,Core #4 (SMU),0
+10520,Core #5 (SMU),0
+10520,Core #6 (SMU),0
+10520,Core #7 (SMU),0
+10520,Core #8 (SMU),0
+10626,Package,0
+10626,Core #1 (SMU),0
+10626,Core #2 (SMU),0
+10626,Core #3 (SMU),0
+10626,Core #4 (SMU),0
+10626,Core #5 (SMU),0
+10626,Core #6 (SMU),0
+10626,Core #7 (SMU),0
+10626,Core #8 (SMU),0
+10737,Package,0
+10737,Core #1 (SMU),0
+10737,Core #2 (SMU),0
+10737,Core #3 (SMU),0
+10737,Core #4 (SMU),0
+10737,Core #5 (SMU),0
+10737,Core #6 (SMU),0
+10737,Core #7 (SMU),0
+10737,Core #8 (SMU),0
+10859,Package,0
+10859,Core #1 (SMU),0
+10859,Core #2 (SMU),0
+10859,Core #3 (SMU),0
+10859,Core #4 (SMU),0
+10859,Core #5 (SMU),0
+10859,Core #6 (SMU),0
+10859,Core #7 (SMU),0
+10859,Core #8 (SMU),0
+10961,Package,0
+10961,Core #1 (SMU),0
+10961,Core #2 (SMU),0
+10961,Core #3 (SMU),0
+10961,Core #4 (SMU),0
+10961,Core #5 (SMU),0
+10961,Core #6 (SMU),0
+10961,Core #7 (SMU),0
+10961,Core #8 (SMU),0
+11077,Package,0
+11077,Core #1 (SMU),0
+11077,Core #2 (SMU),0
+11077,Core #3 (SMU),0
+11077,Core #4 (SMU),0
+11077,Core #5 (SMU),0
+11077,Core #6 (SMU),0
+11077,Core #7 (SMU),0
+11077,Core #8 (SMU),0
+11195,Package,0
+11195,Core #1 (SMU),0
+11195,Core #2 (SMU),0
+11195,Core #3 (SMU),0
+11195,Core #4 (SMU),0
+11195,Core #5 (SMU),0
+11195,Core #6 (SMU),0
+11195,Core #7 (SMU),0
+11195,Core #8 (SMU),0
+11318,Package,0
+11318,Core #1 (SMU),0
+11318,Core #2 (SMU),0
+11318,Core #3 (SMU),0
+11318,Core #4 (SMU),0
+11318,Core #5 (SMU),0
+11318,Core #6 (SMU),0
+11318,Core #7 (SMU),0
+11318,Core #8 (SMU),0
+11431,Package,0
+11431,Core #1 (SMU),0
+11431,Core #2 (SMU),0
+11431,Core #3 (SMU),0
+11431,Core #4 (SMU),0
+11431,Core #5 (SMU),0
+11431,Core #6 (SMU),0
+11431,Core #7 (SMU),0
+11431,Core #8 (SMU),0
+11563,Package,0
+11563,Core #1 (SMU),0
+11563,Core #2 (SMU),0
+11563,Core #3 (SMU),0
+11563,Core #4 (SMU),0
+11563,Core #5 (SMU),0
+11563,Core #6 (SMU),0
+11563,Core #7 (SMU),0
+11563,Core #8 (SMU),0
+11683,Package,0
+11683,Core #1 (SMU),0
+11683,Core #2 (SMU),0
+11683,Core #3 (SMU),0
+11683,Core #4 (SMU),0
+11683,Core #5 (SMU),0
+11683,Core #6 (SMU),0
+11683,Core #7 (SMU),0
+11683,Core #8 (SMU),0
+11795,Package,0
+11795,Core #1 (SMU),0
+11795,Core #2 (SMU),0
+11795,Core #3 (SMU),0
+11795,Core #4 (SMU),0
+11795,Core #5 (SMU),0
+11795,Core #6 (SMU),0
+11795,Core #7 (SMU),0
+11795,Core #8 (SMU),0
+11914,Package,0
+11914,Core #1 (SMU),0
+11914,Core #2 (SMU),0
+11914,Core #3 (SMU),0
+11914,Core #4 (SMU),0
+11914,Core #5 (SMU),0
+11914,Core #6 (SMU),0
+11914,Core #7 (SMU),0
+11914,Core #8 (SMU),0
+12028,Package,0
+12028,Core #1 (SMU),0
+12028,Core #2 (SMU),0
+12028,Core #3 (SMU),0
+12028,Core #4 (SMU),0
+12028,Core #5 (SMU),0
+12028,Core #6 (SMU),0
+12028,Core #7 (SMU),0
+12028,Core #8 (SMU),0
+12154,Package,0
+12154,Core #1 (SMU),0
+12154,Core #2 (SMU),0
+12154,Core #3 (SMU),0
+12154,Core #4 (SMU),0
+12154,Core #5 (SMU),0
+12154,Core #6 (SMU),0
+12154,Core #7 (SMU),0
+12154,Core #8 (SMU),0
+12267,Package,0
+12267,Core #1 (SMU),0
+12267,Core #2 (SMU),0
+12267,Core #3 (SMU),0
+12267,Core #4 (SMU),0
+12267,Core #5 (SMU),0
+12267,Core #6 (SMU),0
+12267,Core #7 (SMU),0
+12267,Core #8 (SMU),0
+12379,Package,0
+12379,Core #1 (SMU),0
+12379,Core #2 (SMU),0
+12379,Core #3 (SMU),0
+12379,Core #4 (SMU),0
+12379,Core #5 (SMU),0
+12379,Core #6 (SMU),0
+12379,Core #7 (SMU),0
+12379,Core #8 (SMU),0
+12490,Package,0
+12490,Core #1 (SMU),0
+12490,Core #2 (SMU),0
+12490,Core #3 (SMU),0
+12490,Core #4 (SMU),0
+12490,Core #5 (SMU),0
+12490,Core #6 (SMU),0
+12490,Core #7 (SMU),0
+12490,Core #8 (SMU),0
+12602,Package,0
+12602,Core #1 (SMU),0
+12602,Core #2 (SMU),0
+12602,Core #3 (SMU),0
+12602,Core #4 (SMU),0
+12602,Core #5 (SMU),0
+12602,Core #6 (SMU),0
+12602,Core #7 (SMU),0
+12602,Core #8 (SMU),0
+12713,Package,0
+12713,Core #1 (SMU),0
+12713,Core #2 (SMU),0
+12713,Core #3 (SMU),0
+12713,Core #4 (SMU),0
+12713,Core #5 (SMU),0
+12713,Core #6 (SMU),0
+12713,Core #7 (SMU),0
+12713,Core #8 (SMU),0
+12815,Package,0
+12815,Core #1 (SMU),0
+12815,Core #2 (SMU),0
+12815,Core #3 (SMU),0
+12815,Core #4 (SMU),0
+12815,Core #5 (SMU),0
+12815,Core #6 (SMU),0
+12815,Core #7 (SMU),0
+12815,Core #8 (SMU),0
+12934,Package,0
+12934,Core #1 (SMU),0
+12934,Core #2 (SMU),0
+12934,Core #3 (SMU),0
+12934,Core #4 (SMU),0
+12934,Core #5 (SMU),0
+12934,Core #6 (SMU),0
+12934,Core #7 (SMU),0
+12934,Core #8 (SMU),0
+13069,Package,0
+13069,Core #1 (SMU),0
+13069,Core #2 (SMU),0
+13069,Core #3 (SMU),0
+13069,Core #4 (SMU),0
+13069,Core #5 (SMU),0
+13069,Core #6 (SMU),0
+13069,Core #7 (SMU),0
+13069,Core #8 (SMU),0
+13175,Package,0
+13175,Core #1 (SMU),0
+13175,Core #2 (SMU),0
+13175,Core #3 (SMU),0
+13175,Core #4 (SMU),0
+13175,Core #5 (SMU),0
+13175,Core #6 (SMU),0
+13175,Core #7 (SMU),0
+13175,Core #8 (SMU),0
+13292,Package,0
+13292,Core #1 (SMU),0
+13292,Core #2 (SMU),0
+13292,Core #3 (SMU),0
+13292,Core #4 (SMU),0
+13292,Core #5 (SMU),0
+13292,Core #6 (SMU),0
+13292,Core #7 (SMU),0
+13292,Core #8 (SMU),0
+13400,Package,0
+13400,Core #1 (SMU),0
+13400,Core #2 (SMU),0
+13400,Core #3 (SMU),0
+13400,Core #4 (SMU),0
+13400,Core #5 (SMU),0
+13400,Core #6 (SMU),0
+13400,Core #7 (SMU),0
+13400,Core #8 (SMU),0
+13509,Package,0
+13509,Core #1 (SMU),0
+13509,Core #2 (SMU),0
+13509,Core #3 (SMU),0
+13509,Core #4 (SMU),0
+13509,Core #5 (SMU),0
+13509,Core #6 (SMU),0
+13509,Core #7 (SMU),0
+13509,Core #8 (SMU),0
+13613,Package,0
+13613,Core #1 (SMU),0
+13613,Core #2 (SMU),0
+13613,Core #3 (SMU),0
+13613,Core #4 (SMU),0
+13613,Core #5 (SMU),0
+13613,Core #6 (SMU),0
+13613,Core #7 (SMU),0
+13613,Core #8 (SMU),0
+13731,Package,0
+13731,Core #1 (SMU),0
+13731,Core #2 (SMU),0
+13731,Core #3 (SMU),0
+13731,Core #4 (SMU),0
+13731,Core #5 (SMU),0
+13731,Core #6 (SMU),0
+13731,Core #7 (SMU),0
+13731,Core #8 (SMU),0
+13846,Package,0
+13846,Core #1 (SMU),0
+13846,Core #2 (SMU),0
+13846,Core #3 (SMU),0
+13846,Core #4 (SMU),0
+13846,Core #5 (SMU),0
+13846,Core #6 (SMU),0
+13846,Core #7 (SMU),0
+13846,Core #8 (SMU),0
+13962,Package,0
+13962,Core #1 (SMU),0
+13962,Core #2 (SMU),0
+13962,Core #3 (SMU),0
+13962,Core #4 (SMU),0
+13962,Core #5 (SMU),0
+13962,Core #6 (SMU),0
+13962,Core #7 (SMU),0
+13962,Core #8 (SMU),0
+14071,Package,0
+14071,Core #1 (SMU),0
+14071,Core #2 (SMU),0
+14071,Core #3 (SMU),0
+14071,Core #4 (SMU),0
+14071,Core #5 (SMU),0
+14071,Core #6 (SMU),0
+14071,Core #7 (SMU),0
+14071,Core #8 (SMU),0
+14176,Package,0
+14176,Core #1 (SMU),0
+14176,Core #2 (SMU),0
+14176,Core #3 (SMU),0
+14176,Core #4 (SMU),0
+14176,Core #5 (SMU),0
+14176,Core #6 (SMU),0
+14176,Core #7 (SMU),0
+14176,Core #8 (SMU),0
+14287,Package,0
+14287,Core #1 (SMU),0
+14287,Core #2 (SMU),0
+14287,Core #3 (SMU),0
+14287,Core #4 (SMU),0
+14287,Core #5 (SMU),0
+14287,Core #6 (SMU),0
+14287,Core #7 (SMU),0
+14287,Core #8 (SMU),0
+14403,Package,0
+14403,Core #1 (SMU),0
+14403,Core #2 (SMU),0
+14403,Core #3 (SMU),0
+14403,Core #4 (SMU),0
+14403,Core #5 (SMU),0
+14403,Core #6 (SMU),0
+14403,Core #7 (SMU),0
+14403,Core #8 (SMU),0
+14521,Package,0
+14521,Core #1 (SMU),0
+14521,Core #2 (SMU),0
+14521,Core #3 (SMU),0
+14521,Core #4 (SMU),0
+14521,Core #5 (SMU),0
+14521,Core #6 (SMU),0
+14521,Core #7 (SMU),0
+14521,Core #8 (SMU),0
+14640,Package,0
+14640,Core #1 (SMU),0
+14640,Core #2 (SMU),0
+14640,Core #3 (SMU),0
+14640,Core #4 (SMU),0
+14640,Core #5 (SMU),0
+14640,Core #6 (SMU),0
+14640,Core #7 (SMU),0
+14640,Core #8 (SMU),0
+14760,Package,0
+14760,Core #1 (SMU),0
+14760,Core #2 (SMU),0
+14760,Core #3 (SMU),0
+14760,Core #4 (SMU),0
+14760,Core #5 (SMU),0
+14760,Core #6 (SMU),0
+14760,Core #7 (SMU),0
+14760,Core #8 (SMU),0
+14865,Package,0
+14865,Core #1 (SMU),0
+14865,Core #2 (SMU),0
+14865,Core #3 (SMU),0
+14865,Core #4 (SMU),0
+14865,Core #5 (SMU),0
+14865,Core #6 (SMU),0
+14865,Core #7 (SMU),0
+14865,Core #8 (SMU),0
+14975,Package,0
+14975,Core #1 (SMU),0
+14975,Core #2 (SMU),0
+14975,Core #3 (SMU),0
+14975,Core #4 (SMU),0
+14975,Core #5 (SMU),0
+14975,Core #6 (SMU),0
+14975,Core #7 (SMU),0
+14975,Core #8 (SMU),0
+15078,Package,0
+15078,Core #1 (SMU),0
+15078,Core #2 (SMU),0
+15078,Core #3 (SMU),0
+15078,Core #4 (SMU),0
+15078,Core #5 (SMU),0
+15078,Core #6 (SMU),0
+15078,Core #7 (SMU),0
+15078,Core #8 (SMU),0
+15190,Package,0
+15190,Core #1 (SMU),0
+15190,Core #2 (SMU),0
+15190,Core #3 (SMU),0
+15190,Core #4 (SMU),0
+15190,Core #5 (SMU),0
+15190,Core #6 (SMU),0
+15190,Core #7 (SMU),0
+15190,Core #8 (SMU),0
+15304,Package,0
+15304,Core #1 (SMU),0
+15304,Core #2 (SMU),0
+15304,Core #3 (SMU),0
+15304,Core #4 (SMU),0
+15304,Core #5 (SMU),0
+15304,Core #6 (SMU),0
+15304,Core #7 (SMU),0
+15304,Core #8 (SMU),0
+15416,Package,0
+15416,Core #1 (SMU),0
+15416,Core #2 (SMU),0
+15416,Core #3 (SMU),0
+15416,Core #4 (SMU),0
+15416,Core #5 (SMU),0
+15416,Core #6 (SMU),0
+15416,Core #7 (SMU),0
+15416,Core #8 (SMU),0
+15532,Package,0
+15532,Core #1 (SMU),0
+15532,Core #2 (SMU),0
+15532,Core #3 (SMU),0
+15532,Core #4 (SMU),0
+15532,Core #5 (SMU),0
+15532,Core #6 (SMU),0
+15532,Core #7 (SMU),0
+15532,Core #8 (SMU),0
+15648,Package,0
+15648,Core #1 (SMU),0
+15648,Core #2 (SMU),0
+15648,Core #3 (SMU),0
+15648,Core #4 (SMU),0
+15648,Core #5 (SMU),0
+15648,Core #6 (SMU),0
+15648,Core #7 (SMU),0
+15648,Core #8 (SMU),0
+15755,Package,0
+15755,Core #1 (SMU),0
+15755,Core #2 (SMU),0
+15755,Core #3 (SMU),0
+15755,Core #4 (SMU),0
+15755,Core #5 (SMU),0
+15755,Core #6 (SMU),0
+15755,Core #7 (SMU),0
+15755,Core #8 (SMU),0
+15870,Package,0
+15870,Core #1 (SMU),0
+15870,Core #2 (SMU),0
+15870,Core #3 (SMU),0
+15870,Core #4 (SMU),0
+15870,Core #5 (SMU),0
+15870,Core #6 (SMU),0
+15870,Core #7 (SMU),0
+15870,Core #8 (SMU),0
+15977,Package,0
+15977,Core #1 (SMU),0
+15977,Core #2 (SMU),0
+15977,Core #3 (SMU),0
+15977,Core #4 (SMU),0
+15977,Core #5 (SMU),0
+15977,Core #6 (SMU),0
+15977,Core #7 (SMU),0
+15977,Core #8 (SMU),0
+16094,Package,0
+16094,Core #1 (SMU),0
+16094,Core #2 (SMU),0
+16094,Core #3 (SMU),0
+16094,Core #4 (SMU),0
+16094,Core #5 (SMU),0
+16094,Core #6 (SMU),0
+16094,Core #7 (SMU),0
+16094,Core #8 (SMU),0
+16210,Package,0
+16210,Core #1 (SMU),0
+16210,Core #2 (SMU),0
+16210,Core #3 (SMU),0
+16210,Core #4 (SMU),0
+16210,Core #5 (SMU),0
+16210,Core #6 (SMU),0
+16210,Core #7 (SMU),0
+16210,Core #8 (SMU),0
+16321,Package,0
+16321,Core #1 (SMU),0
+16321,Core #2 (SMU),0
+16321,Core #3 (SMU),0
+16321,Core #4 (SMU),0
+16321,Core #5 (SMU),0
+16321,Core #6 (SMU),0
+16321,Core #7 (SMU),0
+16321,Core #8 (SMU),0
+16428,Package,0
+16428,Core #1 (SMU),0
+16428,Core #2 (SMU),0
+16428,Core #3 (SMU),0
+16428,Core #4 (SMU),0
+16428,Core #5 (SMU),0
+16428,Core #6 (SMU),0
+16428,Core #7 (SMU),0
+16428,Core #8 (SMU),0
+16539,Package,0
+16539,Core #1 (SMU),0
+16539,Core #2 (SMU),0
+16539,Core #3 (SMU),0
+16539,Core #4 (SMU),0
+16539,Core #5 (SMU),0
+16539,Core #6 (SMU),0
+16539,Core #7 (SMU),0
+16539,Core #8 (SMU),0
+16652,Package,0
+16652,Core #1 (SMU),0
+16652,Core #2 (SMU),0
+16652,Core #3 (SMU),0
+16652,Core #4 (SMU),0
+16652,Core #5 (SMU),0
+16652,Core #6 (SMU),0
+16652,Core #7 (SMU),0
+16652,Core #8 (SMU),0
+16762,Package,0
+16762,Core #1 (SMU),0
+16762,Core #2 (SMU),0
+16762,Core #3 (SMU),0
+16762,Core #4 (SMU),0
+16762,Core #5 (SMU),0
+16762,Core #6 (SMU),0
+16762,Core #7 (SMU),0
+16762,Core #8 (SMU),0
+16870,Package,0
+16870,Core #1 (SMU),0
+16870,Core #2 (SMU),0
+16870,Core #3 (SMU),0
+16870,Core #4 (SMU),0
+16870,Core #5 (SMU),0
+16870,Core #6 (SMU),0
+16870,Core #7 (SMU),0
+16870,Core #8 (SMU),0
+16995,Package,0
+16995,Core #1 (SMU),0
+16995,Core #2 (SMU),0
+16995,Core #3 (SMU),0
+16995,Core #4 (SMU),0
+16995,Core #5 (SMU),0
+16995,Core #6 (SMU),0
+16995,Core #7 (SMU),0
+16995,Core #8 (SMU),0
+17110,Package,0
+17110,Core #1 (SMU),0
+17110,Core #2 (SMU),0
+17110,Core #3 (SMU),0
+17110,Core #4 (SMU),0
+17110,Core #5 (SMU),0
+17110,Core #6 (SMU),0
+17110,Core #7 (SMU),0
+17110,Core #8 (SMU),0
+17219,Package,0
+17219,Core #1 (SMU),0
+17219,Core #2 (SMU),0
+17219,Core #3 (SMU),0
+17219,Core #4 (SMU),0
+17219,Core #5 (SMU),0
+17219,Core #6 (SMU),0
+17219,Core #7 (SMU),0
+17219,Core #8 (SMU),0
+17346,Package,0
+17346,Core #1 (SMU),0
+17346,Core #2 (SMU),0
+17346,Core #3 (SMU),0
+17346,Core #4 (SMU),0
+17346,Core #5 (SMU),0
+17346,Core #6 (SMU),0
+17346,Core #7 (SMU),0
+17346,Core #8 (SMU),0
+17466,Package,0
+17466,Core #1 (SMU),0
+17466,Core #2 (SMU),0
+17466,Core #3 (SMU),0
+17466,Core #4 (SMU),0
+17466,Core #5 (SMU),0
+17466,Core #6 (SMU),0
+17466,Core #7 (SMU),0
+17466,Core #8 (SMU),0
+17568,Package,0
+17568,Core #1 (SMU),0
+17568,Core #2 (SMU),0
+17568,Core #3 (SMU),0
+17568,Core #4 (SMU),0
+17568,Core #5 (SMU),0
+17568,Core #6 (SMU),0
+17568,Core #7 (SMU),0
+17568,Core #8 (SMU),0
+17672,Package,0
+17672,Core #1 (SMU),0
+17672,Core #2 (SMU),0
+17672,Core #3 (SMU),0
+17672,Core #4 (SMU),0
+17672,Core #5 (SMU),0
+17672,Core #6 (SMU),0
+17672,Core #7 (SMU),0
+17672,Core #8 (SMU),0
+17788,Package,0
+17788,Core #1 (SMU),0
+17788,Core #2 (SMU),0
+17788,Core #3 (SMU),0
+17788,Core #4 (SMU),0
+17788,Core #5 (SMU),0
+17788,Core #6 (SMU),0
+17788,Core #7 (SMU),0
+17788,Core #8 (SMU),0
+17898,Package,0
+17898,Core #1 (SMU),0
+17898,Core #2 (SMU),0
+17898,Core #3 (SMU),0
+17898,Core #4 (SMU),0
+17898,Core #5 (SMU),0
+17898,Core #6 (SMU),0
+17898,Core #7 (SMU),0
+17898,Core #8 (SMU),0
+18003,Package,0
+18003,Core #1 (SMU),0
+18003,Core #2 (SMU),0
+18003,Core #3 (SMU),0
+18003,Core #4 (SMU),0
+18003,Core #5 (SMU),0
+18003,Core #6 (SMU),0
+18003,Core #7 (SMU),0
+18003,Core #8 (SMU),0
+18110,Package,0
+18110,Core #1 (SMU),0
+18110,Core #2 (SMU),0
+18110,Core #3 (SMU),0
+18110,Core #4 (SMU),0
+18110,Core #5 (SMU),0
+18110,Core #6 (SMU),0
+18110,Core #7 (SMU),0
+18110,Core #8 (SMU),0
+18226,Package,0
+18226,Core #1 (SMU),0
+18226,Core #2 (SMU),0
+18226,Core #3 (SMU),0
+18226,Core #4 (SMU),0
+18226,Core #5 (SMU),0
+18226,Core #6 (SMU),0
+18226,Core #7 (SMU),0
+18226,Core #8 (SMU),0
+18336,Package,0
+18336,Core #1 (SMU),0
+18336,Core #2 (SMU),0
+18336,Core #3 (SMU),0
+18336,Core #4 (SMU),0
+18336,Core #5 (SMU),0
+18336,Core #6 (SMU),0
+18336,Core #7 (SMU),0
+18336,Core #8 (SMU),0
+18446,Package,0
+18446,Core #1 (SMU),0
+18446,Core #2 (SMU),0
+18446,Core #3 (SMU),0
+18446,Core #4 (SMU),0
+18446,Core #5 (SMU),0
+18446,Core #6 (SMU),0
+18446,Core #7 (SMU),0
+18446,Core #8 (SMU),0
+18572,Package,0
+18572,Core #1 (SMU),0
+18572,Core #2 (SMU),0
+18572,Core #3 (SMU),0
+18572,Core #4 (SMU),0
+18572,Core #5 (SMU),0
+18572,Core #6 (SMU),0
+18572,Core #7 (SMU),0
+18572,Core #8 (SMU),0
+18674,Package,0
+18674,Core #1 (SMU),0
+18674,Core #2 (SMU),0
+18674,Core #3 (SMU),0
+18674,Core #4 (SMU),0
+18674,Core #5 (SMU),0
+18674,Core #6 (SMU),0
+18674,Core #7 (SMU),0
+18674,Core #8 (SMU),0
+18787,Package,0
+18787,Core #1 (SMU),0
+18787,Core #2 (SMU),0
+18787,Core #3 (SMU),0
+18787,Core #4 (SMU),0
+18787,Core #5 (SMU),0
+18787,Core #6 (SMU),0
+18787,Core #7 (SMU),0
+18787,Core #8 (SMU),0
+18900,Package,0
+18900,Core #1 (SMU),0
+18900,Core #2 (SMU),0
+18900,Core #3 (SMU),0
+18900,Core #4 (SMU),0
+18900,Core #5 (SMU),0
+18900,Core #6 (SMU),0
+18900,Core #7 (SMU),0
+18900,Core #8 (SMU),0
+19011,Package,0
+19011,Core #1 (SMU),0
+19011,Core #2 (SMU),0
+19011,Core #3 (SMU),0
+19011,Core #4 (SMU),0
+19011,Core #5 (SMU),0
+19011,Core #6 (SMU),0
+19011,Core #7 (SMU),0
+19011,Core #8 (SMU),0
+19131,Package,0
+19131,Core #1 (SMU),0
+19131,Core #2 (SMU),0
+19131,Core #3 (SMU),0
+19131,Core #4 (SMU),0
+19131,Core #5 (SMU),0
+19131,Core #6 (SMU),0
+19131,Core #7 (SMU),0
+19131,Core #8 (SMU),0
+19250,Package,0
+19250,Core #1 (SMU),0
+19250,Core #2 (SMU),0
+19250,Core #3 (SMU),0
+19250,Core #4 (SMU),0
+19250,Core #5 (SMU),0
+19250,Core #6 (SMU),0
+19250,Core #7 (SMU),0
+19250,Core #8 (SMU),0
+19364,Package,0
+19364,Core #1 (SMU),0
+19364,Core #2 (SMU),0
+19364,Core #3 (SMU),0
+19364,Core #4 (SMU),0
+19364,Core #5 (SMU),0
+19364,Core #6 (SMU),0
+19364,Core #7 (SMU),0
+19364,Core #8 (SMU),0
+19471,Package,0
+19471,Core #1 (SMU),0
+19471,Core #2 (SMU),0
+19471,Core #3 (SMU),0
+19471,Core #4 (SMU),0
+19471,Core #5 (SMU),0
+19471,Core #6 (SMU),0
+19471,Core #7 (SMU),0
+19471,Core #8 (SMU),0
+19578,Package,0
+19578,Core #1 (SMU),0
+19578,Core #2 (SMU),0
+19578,Core #3 (SMU),0
+19578,Core #4 (SMU),0
+19578,Core #5 (SMU),0
+19578,Core #6 (SMU),0
+19578,Core #7 (SMU),0
+19578,Core #8 (SMU),0
+19707,Package,0
+19707,Core #1 (SMU),0
+19707,Core #2 (SMU),0
+19707,Core #3 (SMU),0
+19707,Core #4 (SMU),0
+19707,Core #5 (SMU),0
+19707,Core #6 (SMU),0
+19707,Core #7 (SMU),0
+19707,Core #8 (SMU),0
+19824,Package,0
+19824,Core #1 (SMU),0
+19824,Core #2 (SMU),0
+19824,Core #3 (SMU),0
+19824,Core #4 (SMU),0
+19824,Core #5 (SMU),0
+19824,Core #6 (SMU),0
+19824,Core #7 (SMU),0
+19824,Core #8 (SMU),0
+19937,Package,0
+19937,Core #1 (SMU),0
+19937,Core #2 (SMU),0
+19937,Core #3 (SMU),0
+19937,Core #4 (SMU),0
+19937,Core #5 (SMU),0
+19937,Core #6 (SMU),0
+19937,Core #7 (SMU),0
+19937,Core #8 (SMU),0
+20052,Package,0
+20052,Core #1 (SMU),0
+20052,Core #2 (SMU),0
+20052,Core #3 (SMU),0
+20052,Core #4 (SMU),0
+20052,Core #5 (SMU),0
+20052,Core #6 (SMU),0
+20052,Core #7 (SMU),0
+20052,Core #8 (SMU),0
+20159,Package,0
+20159,Core #1 (SMU),0
+20159,Core #2 (SMU),0
+20159,Core #3 (SMU),0
+20159,Core #4 (SMU),0
+20159,Core #5 (SMU),0
+20159,Core #6 (SMU),0
+20159,Core #7 (SMU),0
+20159,Core #8 (SMU),0
+20266,Package,0
+20266,Core #1 (SMU),0
+20266,Core #2 (SMU),0
+20266,Core #3 (SMU),0
+20266,Core #4 (SMU),0
+20266,Core #5 (SMU),0
+20266,Core #6 (SMU),0
+20266,Core #7 (SMU),0
+20266,Core #8 (SMU),0
+20381,Package,0
+20381,Core #1 (SMU),0
+20381,Core #2 (SMU),0
+20381,Core #3 (SMU),0
+20381,Core #4 (SMU),0
+20381,Core #5 (SMU),0
+20381,Core #6 (SMU),0
+20381,Core #7 (SMU),0
+20381,Core #8 (SMU),0
+20497,Package,0
+20497,Core #1 (SMU),0
+20497,Core #2 (SMU),0
+20497,Core #3 (SMU),0
+20497,Core #4 (SMU),0
+20497,Core #5 (SMU),0
+20497,Core #6 (SMU),0
+20497,Core #7 (SMU),0
+20497,Core #8 (SMU),0
+20630,Package,0
+20630,Core #1 (SMU),0
+20630,Core #2 (SMU),0
+20630,Core #3 (SMU),0
+20630,Core #4 (SMU),0
+20630,Core #5 (SMU),0
+20630,Core #6 (SMU),0
+20630,Core #7 (SMU),0
+20630,Core #8 (SMU),0
+20740,Package,0
+20740,Core #1 (SMU),0
+20740,Core #2 (SMU),0
+20740,Core #3 (SMU),0
+20740,Core #4 (SMU),0
+20740,Core #5 (SMU),0
+20740,Core #6 (SMU),0
+20740,Core #7 (SMU),0
+20740,Core #8 (SMU),0
+20847,Package,0
+20847,Core #1 (SMU),0
+20847,Core #2 (SMU),0
+20847,Core #3 (SMU),0
+20847,Core #4 (SMU),0
+20847,Core #5 (SMU),0
+20847,Core #6 (SMU),0
+20847,Core #7 (SMU),0
+20847,Core #8 (SMU),0
+20957,Package,0
+20957,Core #1 (SMU),0
+20957,Core #2 (SMU),0
+20957,Core #3 (SMU),0
+20957,Core #4 (SMU),0
+20957,Core #5 (SMU),0
+20957,Core #6 (SMU),0
+20957,Core #7 (SMU),0
+20957,Core #8 (SMU),0
+21072,Package,0
+21072,Core #1 (SMU),0
+21072,Core #2 (SMU),0
+21072,Core #3 (SMU),0
+21072,Core #4 (SMU),0
+21072,Core #5 (SMU),0
+21072,Core #6 (SMU),0
+21072,Core #7 (SMU),0
+21072,Core #8 (SMU),0
+21176,Package,0
+21176,Core #1 (SMU),0
+21176,Core #2 (SMU),0
+21176,Core #3 (SMU),0
+21176,Core #4 (SMU),0
+21176,Core #5 (SMU),0
+21176,Core #6 (SMU),0
+21176,Core #7 (SMU),0
+21176,Core #8 (SMU),0
+21293,Package,0
+21293,Core #1 (SMU),0
+21293,Core #2 (SMU),0
+21293,Core #3 (SMU),0
+21293,Core #4 (SMU),0
+21293,Core #5 (SMU),0
+21293,Core #6 (SMU),0
+21293,Core #7 (SMU),0
+21293,Core #8 (SMU),0
+21425,Package,0
+21425,Core #1 (SMU),0
+21425,Core #2 (SMU),0
+21425,Core #3 (SMU),0
+21425,Core #4 (SMU),0
+21425,Core #5 (SMU),0
+21425,Core #6 (SMU),0
+21425,Core #7 (SMU),0
+21425,Core #8 (SMU),0
+21544,Package,0
+21544,Core #1 (SMU),0
+21544,Core #2 (SMU),0
+21544,Core #3 (SMU),0
+21544,Core #4 (SMU),0
+21544,Core #5 (SMU),0
+21544,Core #6 (SMU),0
+21544,Core #7 (SMU),0
+21544,Core #8 (SMU),0
+21655,Package,0
+21655,Core #1 (SMU),0
+21655,Core #2 (SMU),0
+21655,Core #3 (SMU),0
+21655,Core #4 (SMU),0
+21655,Core #5 (SMU),0
+21655,Core #6 (SMU),0
+21655,Core #7 (SMU),0
+21655,Core #8 (SMU),0
+21768,Package,0
+21768,Core #1 (SMU),0
+21768,Core #2 (SMU),0
+21768,Core #3 (SMU),0
+21768,Core #4 (SMU),0
+21768,Core #5 (SMU),0
+21768,Core #6 (SMU),0
+21768,Core #7 (SMU),0
+21768,Core #8 (SMU),0
+21880,Package,0
+21880,Core #1 (SMU),0
+21880,Core #2 (SMU),0
+21880,Core #3 (SMU),0
+21880,Core #4 (SMU),0
+21880,Core #5 (SMU),0
+21880,Core #6 (SMU),0
+21880,Core #7 (SMU),0
+21880,Core #8 (SMU),0
+22006,Package,0
+22006,Core #1 (SMU),0
+22006,Core #2 (SMU),0
+22006,Core #3 (SMU),0
+22006,Core #4 (SMU),0
+22006,Core #5 (SMU),0
+22006,Core #6 (SMU),0
+22006,Core #7 (SMU),0
+22006,Core #8 (SMU),0
+22114,Package,0
+22114,Core #1 (SMU),0
+22114,Core #2 (SMU),0
+22114,Core #3 (SMU),0
+22114,Core #4 (SMU),0
+22114,Core #5 (SMU),0
+22114,Core #6 (SMU),0
+22114,Core #7 (SMU),0
+22114,Core #8 (SMU),0
+22227,Package,0
+22227,Core #1 (SMU),0
+22227,Core #2 (SMU),0
+22227,Core #3 (SMU),0
+22227,Core #4 (SMU),0
+22227,Core #5 (SMU),0
+22227,Core #6 (SMU),0
+22227,Core #7 (SMU),0
+22227,Core #8 (SMU),0
+22346,Package,0
+22346,Core #1 (SMU),0
+22346,Core #2 (SMU),0
+22346,Core #3 (SMU),0
+22346,Core #4 (SMU),0
+22346,Core #5 (SMU),0
+22346,Core #6 (SMU),0
+22346,Core #7 (SMU),0
+22346,Core #8 (SMU),0
+22454,Package,0
+22454,Core #1 (SMU),0
+22454,Core #2 (SMU),0
+22454,Core #3 (SMU),0
+22454,Core #4 (SMU),0
+22454,Core #5 (SMU),0
+22454,Core #6 (SMU),0
+22454,Core #7 (SMU),0
+22454,Core #8 (SMU),0
+22563,Package,0
+22563,Core #1 (SMU),0
+22563,Core #2 (SMU),0
+22563,Core #3 (SMU),0
+22563,Core #4 (SMU),0
+22563,Core #5 (SMU),0
+22563,Core #6 (SMU),0
+22563,Core #7 (SMU),0
+22563,Core #8 (SMU),0
+22683,Package,0
+22683,Core #1 (SMU),0
+22683,Core #2 (SMU),0
+22683,Core #3 (SMU),0
+22683,Core #4 (SMU),0
+22683,Core #5 (SMU),0
+22683,Core #6 (SMU),0
+22683,Core #7 (SMU),0
+22683,Core #8 (SMU),0
+22792,Package,0
+22792,Core #1 (SMU),0
+22792,Core #2 (SMU),0
+22792,Core #3 (SMU),0
+22792,Core #4 (SMU),0
+22792,Core #5 (SMU),0
+22792,Core #6 (SMU),0
+22792,Core #7 (SMU),0
+22792,Core #8 (SMU),0
+22900,Package,0
+22900,Core #1 (SMU),0
+22900,Core #2 (SMU),0
+22900,Core #3 (SMU),0
+22900,Core #4 (SMU),0
+22900,Core #5 (SMU),0
+22900,Core #6 (SMU),0
+22900,Core #7 (SMU),0
+22900,Core #8 (SMU),0
+23008,Package,0
+23008,Core #1 (SMU),0
+23008,Core #2 (SMU),0
+23008,Core #3 (SMU),0
+23008,Core #4 (SMU),0
+23008,Core #5 (SMU),0
+23008,Core #6 (SMU),0
+23008,Core #7 (SMU),0
+23008,Core #8 (SMU),0
+23113,Package,0
+23113,Core #1 (SMU),0
+23113,Core #2 (SMU),0
+23113,Core #3 (SMU),0
+23113,Core #4 (SMU),0
+23113,Core #5 (SMU),0
+23113,Core #6 (SMU),0
+23113,Core #7 (SMU),0
+23113,Core #8 (SMU),0
+23230,Package,0
+23230,Core #1 (SMU),0
+23230,Core #2 (SMU),0
+23230,Core #3 (SMU),0
+23230,Core #4 (SMU),0
+23230,Core #5 (SMU),0
+23230,Core #6 (SMU),0
+23230,Core #7 (SMU),0
+23230,Core #8 (SMU),0
+23355,Package,0
+23355,Core #1 (SMU),0
+23355,Core #2 (SMU),0
+23355,Core #3 (SMU),0
+23355,Core #4 (SMU),0
+23355,Core #5 (SMU),0
+23355,Core #6 (SMU),0
+23355,Core #7 (SMU),0
+23355,Core #8 (SMU),0
+23466,Package,0
+23466,Core #1 (SMU),0
+23466,Core #2 (SMU),0
+23466,Core #3 (SMU),0
+23466,Core #4 (SMU),0
+23466,Core #5 (SMU),0
+23466,Core #6 (SMU),0
+23466,Core #7 (SMU),0
+23466,Core #8 (SMU),0
+23581,Package,0
+23581,Core #1 (SMU),0
+23581,Core #2 (SMU),0
+23581,Core #3 (SMU),0
+23581,Core #4 (SMU),0
+23581,Core #5 (SMU),0
+23581,Core #6 (SMU),0
+23581,Core #7 (SMU),0
+23581,Core #8 (SMU),0
+23709,Package,0
+23709,Core #1 (SMU),0
+23709,Core #2 (SMU),0
+23709,Core #3 (SMU),0
+23709,Core #4 (SMU),0
+23709,Core #5 (SMU),0
+23709,Core #6 (SMU),0
+23709,Core #7 (SMU),0
+23709,Core #8 (SMU),0
+23815,Package,0
+23815,Core #1 (SMU),0
+23815,Core #2 (SMU),0
+23815,Core #3 (SMU),0
+23815,Core #4 (SMU),0
+23815,Core #5 (SMU),0
+23815,Core #6 (SMU),0
+23815,Core #7 (SMU),0
+23815,Core #8 (SMU),0
+23927,Package,0
+23927,Core #1 (SMU),0
+23927,Core #2 (SMU),0
+23927,Core #3 (SMU),0
+23927,Core #4 (SMU),0
+23927,Core #5 (SMU),0
+23927,Core #6 (SMU),0
+23927,Core #7 (SMU),0
+23927,Core #8 (SMU),0
+24032,Package,0
+24032,Core #1 (SMU),0
+24032,Core #2 (SMU),0
+24032,Core #3 (SMU),0
+24032,Core #4 (SMU),0
+24032,Core #5 (SMU),0
+24032,Core #6 (SMU),0
+24032,Core #7 (SMU),0
+24032,Core #8 (SMU),0
+24140,Package,0
+24140,Core #1 (SMU),0
+24140,Core #2 (SMU),0
+24140,Core #3 (SMU),0
+24140,Core #4 (SMU),0
+24140,Core #5 (SMU),0
+24140,Core #6 (SMU),0
+24140,Core #7 (SMU),0
+24140,Core #8 (SMU),0
+24255,Package,0
+24255,Core #1 (SMU),0
+24255,Core #2 (SMU),0
+24255,Core #3 (SMU),0
+24255,Core #4 (SMU),0
+24255,Core #5 (SMU),0
+24255,Core #6 (SMU),0
+24255,Core #7 (SMU),0
+24255,Core #8 (SMU),0
+24360,Package,0
+24360,Core #1 (SMU),0
+24360,Core #2 (SMU),0
+24360,Core #3 (SMU),0
+24360,Core #4 (SMU),0
+24360,Core #5 (SMU),0
+24360,Core #6 (SMU),0
+24360,Core #7 (SMU),0
+24360,Core #8 (SMU),0
+24482,Package,0
+24482,Core #1 (SMU),0
+24482,Core #2 (SMU),0
+24482,Core #3 (SMU),0
+24482,Core #4 (SMU),0
+24482,Core #5 (SMU),0
+24482,Core #6 (SMU),0
+24482,Core #7 (SMU),0
+24482,Core #8 (SMU),0
+24596,Package,0
+24596,Core #1 (SMU),0
+24596,Core #2 (SMU),0
+24596,Core #3 (SMU),0
+24596,Core #4 (SMU),0
+24596,Core #5 (SMU),0
+24596,Core #6 (SMU),0
+24596,Core #7 (SMU),0
+24596,Core #8 (SMU),0
+24702,Package,0
+24702,Core #1 (SMU),0
+24702,Core #2 (SMU),0
+24702,Core #3 (SMU),0
+24702,Core #4 (SMU),0
+24702,Core #5 (SMU),0
+24702,Core #6 (SMU),0
+24702,Core #7 (SMU),0
+24702,Core #8 (SMU),0
+24816,Package,0
+24816,Core #1 (SMU),0
+24816,Core #2 (SMU),0
+24816,Core #3 (SMU),0
+24816,Core #4 (SMU),0
+24816,Core #5 (SMU),0
+24816,Core #6 (SMU),0
+24816,Core #7 (SMU),0
+24816,Core #8 (SMU),0
+24923,Package,0
+24923,Core #1 (SMU),0
+24923,Core #2 (SMU),0
+24923,Core #3 (SMU),0
+24923,Core #4 (SMU),0
+24923,Core #5 (SMU),0
+24923,Core #6 (SMU),0
+24923,Core #7 (SMU),0
+24923,Core #8 (SMU),0
+25041,Package,0
+25041,Core #1 (SMU),0
+25041,Core #2 (SMU),0
+25041,Core #3 (SMU),0
+25041,Core #4 (SMU),0
+25041,Core #5 (SMU),0
+25041,Core #6 (SMU),0
+25041,Core #7 (SMU),0
+25041,Core #8 (SMU),0
+25151,Package,0
+25151,Core #1 (SMU),0
+25151,Core #2 (SMU),0
+25151,Core #3 (SMU),0
+25151,Core #4 (SMU),0
+25151,Core #5 (SMU),0
+25151,Core #6 (SMU),0
+25151,Core #7 (SMU),0
+25151,Core #8 (SMU),0
+25258,Package,0
+25258,Core #1 (SMU),0
+25258,Core #2 (SMU),0
+25258,Core #3 (SMU),0
+25258,Core #4 (SMU),0
+25258,Core #5 (SMU),0
+25258,Core #6 (SMU),0
+25258,Core #7 (SMU),0
+25258,Core #8 (SMU),0
+25371,Package,0
+25371,Core #1 (SMU),0
+25371,Core #2 (SMU),0
+25371,Core #3 (SMU),0
+25371,Core #4 (SMU),0
+25371,Core #5 (SMU),0
+25371,Core #6 (SMU),0
+25371,Core #7 (SMU),0
+25371,Core #8 (SMU),0
+25479,Package,0
+25479,Core #1 (SMU),0
+25479,Core #2 (SMU),0
+25479,Core #3 (SMU),0
+25479,Core #4 (SMU),0
+25479,Core #5 (SMU),0
+25479,Core #6 (SMU),0
+25479,Core #7 (SMU),0
+25479,Core #8 (SMU),0
+25598,Package,0
+25598,Core #1 (SMU),0
+25598,Core #2 (SMU),0
+25598,Core #3 (SMU),0
+25598,Core #4 (SMU),0
+25598,Core #5 (SMU),0
+25598,Core #6 (SMU),0
+25598,Core #7 (SMU),0
+25598,Core #8 (SMU),0
+25704,Package,0
+25704,Core #1 (SMU),0
+25704,Core #2 (SMU),0
+25704,Core #3 (SMU),0
+25704,Core #4 (SMU),0
+25704,Core #5 (SMU),0
+25704,Core #6 (SMU),0
+25704,Core #7 (SMU),0
+25704,Core #8 (SMU),0
+25817,Package,0
+25817,Core #1 (SMU),0
+25817,Core #2 (SMU),0
+25817,Core #3 (SMU),0
+25817,Core #4 (SMU),0
+25817,Core #5 (SMU),0
+25817,Core #6 (SMU),0
+25817,Core #7 (SMU),0
+25817,Core #8 (SMU),0
+25921,Package,0
+25921,Core #1 (SMU),0
+25921,Core #2 (SMU),0
+25921,Core #3 (SMU),0
+25921,Core #4 (SMU),0
+25921,Core #5 (SMU),0
+25921,Core #6 (SMU),0
+25921,Core #7 (SMU),0
+25921,Core #8 (SMU),0
+26040,Package,0
+26040,Core #1 (SMU),0
+26040,Core #2 (SMU),0
+26040,Core #3 (SMU),0
+26040,Core #4 (SMU),0
+26040,Core #5 (SMU),0
+26040,Core #6 (SMU),0
+26040,Core #7 (SMU),0
+26040,Core #8 (SMU),0
+26156,Package,0
+26156,Core #1 (SMU),0
+26156,Core #2 (SMU),0
+26156,Core #3 (SMU),0
+26156,Core #4 (SMU),0
+26156,Core #5 (SMU),0
+26156,Core #6 (SMU),0
+26156,Core #7 (SMU),0
+26156,Core #8 (SMU),0
+26275,Package,0
+26275,Core #1 (SMU),0
+26275,Core #2 (SMU),0
+26275,Core #3 (SMU),0
+26275,Core #4 (SMU),0
+26275,Core #5 (SMU),0
+26275,Core #6 (SMU),0
+26275,Core #7 (SMU),0
+26275,Core #8 (SMU),0
+26385,Package,0
+26385,Core #1 (SMU),0
+26385,Core #2 (SMU),0
+26385,Core #3 (SMU),0
+26385,Core #4 (SMU),0
+26385,Core #5 (SMU),0
+26385,Core #6 (SMU),0
+26385,Core #7 (SMU),0
+26385,Core #8 (SMU),0
+26494,Package,0
+26494,Core #1 (SMU),0
+26494,Core #2 (SMU),0
+26494,Core #3 (SMU),0
+26494,Core #4 (SMU),0
+26494,Core #5 (SMU),0
+26494,Core #6 (SMU),0
+26494,Core #7 (SMU),0
+26494,Core #8 (SMU),0
+26606,Package,0
+26606,Core #1 (SMU),0
+26606,Core #2 (SMU),0
+26606,Core #3 (SMU),0
+26606,Core #4 (SMU),0
+26606,Core #5 (SMU),0
+26606,Core #6 (SMU),0
+26606,Core #7 (SMU),0
+26606,Core #8 (SMU),0
+26713,Package,0
+26713,Core #1 (SMU),0
+26713,Core #2 (SMU),0
+26713,Core #3 (SMU),0
+26713,Core #4 (SMU),0
+26713,Core #5 (SMU),0
+26713,Core #6 (SMU),0
+26713,Core #7 (SMU),0
+26713,Core #8 (SMU),0
+26856,Package,0
+26856,Core #1 (SMU),0
+26856,Core #2 (SMU),0
+26856,Core #3 (SMU),0
+26856,Core #4 (SMU),0
+26856,Core #5 (SMU),0
+26856,Core #6 (SMU),0
+26856,Core #7 (SMU),0
+26856,Core #8 (SMU),0
+26962,Package,0
+26962,Core #1 (SMU),0
+26962,Core #2 (SMU),0
+26962,Core #3 (SMU),0
+26962,Core #4 (SMU),0
+26962,Core #5 (SMU),0
+26962,Core #6 (SMU),0
+26962,Core #7 (SMU),0
+26962,Core #8 (SMU),0
+27069,Package,0
+27069,Core #1 (SMU),0
+27069,Core #2 (SMU),0
+27069,Core #3 (SMU),0
+27069,Core #4 (SMU),0
+27069,Core #5 (SMU),0
+27069,Core #6 (SMU),0
+27069,Core #7 (SMU),0
+27069,Core #8 (SMU),0
+27179,Package,0
+27179,Core #1 (SMU),0
+27179,Core #2 (SMU),0
+27179,Core #3 (SMU),0
+27179,Core #4 (SMU),0
+27179,Core #5 (SMU),0
+27179,Core #6 (SMU),0
+27179,Core #7 (SMU),0
+27179,Core #8 (SMU),0
+27281,Package,0
+27281,Core #1 (SMU),0
+27281,Core #2 (SMU),0
+27281,Core #3 (SMU),0
+27281,Core #4 (SMU),0
+27281,Core #5 (SMU),0
+27281,Core #6 (SMU),0
+27281,Core #7 (SMU),0
+27281,Core #8 (SMU),0
+27390,Package,0
+27390,Core #1 (SMU),0
+27390,Core #2 (SMU),0
+27390,Core #3 (SMU),0
+27390,Core #4 (SMU),0
+27390,Core #5 (SMU),0
+27390,Core #6 (SMU),0
+27390,Core #7 (SMU),0
+27390,Core #8 (SMU),0
+27500,Package,0
+27500,Core #1 (SMU),0
+27500,Core #2 (SMU),0
+27500,Core #3 (SMU),0
+27500,Core #4 (SMU),0
+27500,Core #5 (SMU),0
+27500,Core #6 (SMU),0
+27500,Core #7 (SMU),0
+27500,Core #8 (SMU),0
+27617,Package,0
+27617,Core #1 (SMU),0
+27617,Core #2 (SMU),0
+27617,Core #3 (SMU),0
+27617,Core #4 (SMU),0
+27617,Core #5 (SMU),0
+27617,Core #6 (SMU),0
+27617,Core #7 (SMU),0
+27617,Core #8 (SMU),0
+27727,Package,0
+27727,Core #1 (SMU),0
+27727,Core #2 (SMU),0
+27727,Core #3 (SMU),0
+27727,Core #4 (SMU),0
+27727,Core #5 (SMU),0
+27727,Core #6 (SMU),0
+27727,Core #7 (SMU),0
+27727,Core #8 (SMU),0
+27844,Package,0
+27844,Core #1 (SMU),0
+27844,Core #2 (SMU),0
+27844,Core #3 (SMU),0
+27844,Core #4 (SMU),0
+27844,Core #5 (SMU),0
+27844,Core #6 (SMU),0
+27844,Core #7 (SMU),0
+27844,Core #8 (SMU),0
+27958,Package,0
+27958,Core #1 (SMU),0
+27958,Core #2 (SMU),0
+27958,Core #3 (SMU),0
+27958,Core #4 (SMU),0
+27958,Core #5 (SMU),0
+27958,Core #6 (SMU),0
+27958,Core #7 (SMU),0
+27958,Core #8 (SMU),0
+28082,Package,0
+28082,Core #1 (SMU),0
+28082,Core #2 (SMU),0
+28082,Core #3 (SMU),0
+28082,Core #4 (SMU),0
+28082,Core #5 (SMU),0
+28082,Core #6 (SMU),0
+28082,Core #7 (SMU),0
+28082,Core #8 (SMU),0
+28194,Package,0
+28194,Core #1 (SMU),0
+28194,Core #2 (SMU),0
+28194,Core #3 (SMU),0
+28194,Core #4 (SMU),0
+28194,Core #5 (SMU),0
+28194,Core #6 (SMU),0
+28194,Core #7 (SMU),0
+28194,Core #8 (SMU),0
+28308,Package,0
+28308,Core #1 (SMU),0
+28308,Core #2 (SMU),0
+28308,Core #3 (SMU),0
+28308,Core #4 (SMU),0
+28308,Core #5 (SMU),0
+28308,Core #6 (SMU),0
+28308,Core #7 (SMU),0
+28308,Core #8 (SMU),0
+28435,Package,0
+28435,Core #1 (SMU),0
+28435,Core #2 (SMU),0
+28435,Core #3 (SMU),0
+28435,Core #4 (SMU),0
+28435,Core #5 (SMU),0
+28435,Core #6 (SMU),0
+28435,Core #7 (SMU),0
+28435,Core #8 (SMU),0
+28564,Package,0
+28564,Core #1 (SMU),0
+28564,Core #2 (SMU),0
+28564,Core #3 (SMU),0
+28564,Core #4 (SMU),0
+28564,Core #5 (SMU),0
+28564,Core #6 (SMU),0
+28564,Core #7 (SMU),0
+28564,Core #8 (SMU),0
+28680,Package,0
+28680,Core #1 (SMU),0
+28680,Core #2 (SMU),0
+28680,Core #3 (SMU),0
+28680,Core #4 (SMU),0
+28680,Core #5 (SMU),0
+28680,Core #6 (SMU),0
+28680,Core #7 (SMU),0
+28680,Core #8 (SMU),0
+28793,Package,0
+28793,Core #1 (SMU),0
+28793,Core #2 (SMU),0
+28793,Core #3 (SMU),0
+28793,Core #4 (SMU),0
+28793,Core #5 (SMU),0
+28793,Core #6 (SMU),0
+28793,Core #7 (SMU),0
+28793,Core #8 (SMU),0
+28919,Package,0
+28919,Core #1 (SMU),0
+28919,Core #2 (SMU),0
+28919,Core #3 (SMU),0
+28919,Core #4 (SMU),0
+28919,Core #5 (SMU),0
+28919,Core #6 (SMU),0
+28919,Core #7 (SMU),0
+28919,Core #8 (SMU),0
+29037,Package,0
+29037,Core #1 (SMU),0
+29037,Core #2 (SMU),0
+29037,Core #3 (SMU),0
+29037,Core #4 (SMU),0
+29037,Core #5 (SMU),0
+29037,Core #6 (SMU),0
+29037,Core #7 (SMU),0
+29037,Core #8 (SMU),0
+29145,Package,0
+29145,Core #1 (SMU),0
+29145,Core #2 (SMU),0
+29145,Core #3 (SMU),0
+29145,Core #4 (SMU),0
+29145,Core #5 (SMU),0
+29145,Core #6 (SMU),0
+29145,Core #7 (SMU),0
+29145,Core #8 (SMU),0
+29267,Package,0
+29267,Core #1 (SMU),0
+29267,Core #2 (SMU),0
+29267,Core #3 (SMU),0
+29267,Core #4 (SMU),0
+29267,Core #5 (SMU),0
+29267,Core #6 (SMU),0
+29267,Core #7 (SMU),0
+29267,Core #8 (SMU),0
+29382,Package,0
+29382,Core #1 (SMU),0
+29382,Core #2 (SMU),0
+29382,Core #3 (SMU),0
+29382,Core #4 (SMU),0
+29382,Core #5 (SMU),0
+29382,Core #6 (SMU),0
+29382,Core #7 (SMU),0
+29382,Core #8 (SMU),0
+29497,Package,0
+29497,Core #1 (SMU),0
+29497,Core #2 (SMU),0
+29497,Core #3 (SMU),0
+29497,Core #4 (SMU),0
+29497,Core #5 (SMU),0
+29497,Core #6 (SMU),0
+29497,Core #7 (SMU),0
+29497,Core #8 (SMU),0
+29602,Package,0
+29602,Core #1 (SMU),0
+29602,Core #2 (SMU),0
+29602,Core #3 (SMU),0
+29602,Core #4 (SMU),0
+29602,Core #5 (SMU),0
+29602,Core #6 (SMU),0
+29602,Core #7 (SMU),0
+29602,Core #8 (SMU),0
+29714,Package,0
+29714,Core #1 (SMU),0
+29714,Core #2 (SMU),0
+29714,Core #3 (SMU),0
+29714,Core #4 (SMU),0
+29714,Core #5 (SMU),0
+29714,Core #6 (SMU),0
+29714,Core #7 (SMU),0
+29714,Core #8 (SMU),0
+29818,Package,0
+29818,Core #1 (SMU),0
+29818,Core #2 (SMU),0
+29818,Core #3 (SMU),0
+29818,Core #4 (SMU),0
+29818,Core #5 (SMU),0
+29818,Core #6 (SMU),0
+29818,Core #7 (SMU),0
+29818,Core #8 (SMU),0
+29925,Package,0
+29925,Core #1 (SMU),0
+29925,Core #2 (SMU),0
+29925,Core #3 (SMU),0
+29925,Core #4 (SMU),0
+29925,Core #5 (SMU),0
+29925,Core #6 (SMU),0
+29925,Core #7 (SMU),0
+29925,Core #8 (SMU),0
+30036,Package,0
+30036,Core #1 (SMU),0
+30036,Core #2 (SMU),0
+30036,Core #3 (SMU),0
+30036,Core #4 (SMU),0
+30036,Core #5 (SMU),0
+30036,Core #6 (SMU),0
+30036,Core #7 (SMU),0
+30036,Core #8 (SMU),0
+30141,Package,0
+30141,Core #1 (SMU),0
+30141,Core #2 (SMU),0
+30141,Core #3 (SMU),0
+30141,Core #4 (SMU),0
+30141,Core #5 (SMU),0
+30141,Core #6 (SMU),0
+30141,Core #7 (SMU),0
+30141,Core #8 (SMU),0
+30262,Package,0
+30262,Core #1 (SMU),0
+30262,Core #2 (SMU),0
+30262,Core #3 (SMU),0
+30262,Core #4 (SMU),0
+30262,Core #5 (SMU),0
+30262,Core #6 (SMU),0
+30262,Core #7 (SMU),0
+30262,Core #8 (SMU),0
+30380,Package,0
+30380,Core #1 (SMU),0
+30380,Core #2 (SMU),0
+30380,Core #3 (SMU),0
+30380,Core #4 (SMU),0
+30380,Core #5 (SMU),0
+30380,Core #6 (SMU),0
+30380,Core #7 (SMU),0
+30380,Core #8 (SMU),0
+30486,Package,0
+30486,Core #1 (SMU),0
+30486,Core #2 (SMU),0
+30486,Core #3 (SMU),0
+30486,Core #4 (SMU),0
+30486,Core #5 (SMU),0
+30486,Core #6 (SMU),0
+30486,Core #7 (SMU),0
+30486,Core #8 (SMU),0
+30605,Package,0
+30605,Core #1 (SMU),0
+30605,Core #2 (SMU),0
+30605,Core #3 (SMU),0
+30605,Core #4 (SMU),0
+30605,Core #5 (SMU),0
+30605,Core #6 (SMU),0
+30605,Core #7 (SMU),0
+30605,Core #8 (SMU),0
+30712,Package,0
+30712,Core #1 (SMU),0
+30712,Core #2 (SMU),0
+30712,Core #3 (SMU),0
+30712,Core #4 (SMU),0
+30712,Core #5 (SMU),0
+30712,Core #6 (SMU),0
+30712,Core #7 (SMU),0
+30712,Core #8 (SMU),0
+30826,Package,0
+30826,Core #1 (SMU),0
+30826,Core #2 (SMU),0
+30826,Core #3 (SMU),0
+30826,Core #4 (SMU),0
+30826,Core #5 (SMU),0
+30826,Core #6 (SMU),0
+30826,Core #7 (SMU),0
+30826,Core #8 (SMU),0
+30942,Package,0
+30942,Core #1 (SMU),0
+30942,Core #2 (SMU),0
+30942,Core #3 (SMU),0
+30942,Core #4 (SMU),0
+30942,Core #5 (SMU),0
+30942,Core #6 (SMU),0
+30942,Core #7 (SMU),0
+30942,Core #8 (SMU),0
+31058,Package,0
+31058,Core #1 (SMU),0
+31058,Core #2 (SMU),0
+31058,Core #3 (SMU),0
+31058,Core #4 (SMU),0
+31058,Core #5 (SMU),0
+31058,Core #6 (SMU),0
+31058,Core #7 (SMU),0
+31058,Core #8 (SMU),0
+31164,Package,0
+31164,Core #1 (SMU),0
+31164,Core #2 (SMU),0
+31164,Core #3 (SMU),0
+31164,Core #4 (SMU),0
+31164,Core #5 (SMU),0
+31164,Core #6 (SMU),0
+31164,Core #7 (SMU),0
+31164,Core #8 (SMU),0
+31272,Package,0
+31272,Core #1 (SMU),0
+31272,Core #2 (SMU),0
+31272,Core #3 (SMU),0
+31272,Core #4 (SMU),0
+31272,Core #5 (SMU),0
+31272,Core #6 (SMU),0
+31272,Core #7 (SMU),0
+31272,Core #8 (SMU),0
+31384,Package,0
+31384,Core #1 (SMU),0
+31384,Core #2 (SMU),0
+31384,Core #3 (SMU),0
+31384,Core #4 (SMU),0
+31384,Core #5 (SMU),0
+31384,Core #6 (SMU),0
+31384,Core #7 (SMU),0
+31384,Core #8 (SMU),0
+31488,Package,0
+31488,Core #1 (SMU),0
+31488,Core #2 (SMU),0
+31488,Core #3 (SMU),0
+31488,Core #4 (SMU),0
+31488,Core #5 (SMU),0
+31488,Core #6 (SMU),0
+31488,Core #7 (SMU),0
+31488,Core #8 (SMU),0
+31604,Package,0
+31604,Core #1 (SMU),0
+31604,Core #2 (SMU),0
+31604,Core #3 (SMU),0
+31604,Core #4 (SMU),0
+31604,Core #5 (SMU),0
+31604,Core #6 (SMU),0
+31604,Core #7 (SMU),0
+31604,Core #8 (SMU),0

@@ -1,0 +1,5 @@
+# OpenAI Codex CLI — append to ~/.codex/config.toml (or .codex/config.toml in a trusted project).
+# Equivalent one-liner:  codex mcp add green -- green-mcp
+[mcp_servers.green]
+command = "green-mcp"
+args = []

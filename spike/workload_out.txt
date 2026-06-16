@@ -1,0 +1,1 @@
+WORKLOAD_DONE iterations=500000000 elapsed_s=31.219 checksum=41

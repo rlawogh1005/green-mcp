@@ -1,0 +1,174 @@
+{
+  "originals": {
+    "t1_dupcount": {
+      "net_j": 14.5,
+      "cv_percent": 8.46,
+      "duration_s": 5.11
+    },
+    "t2_transform": {
+      "net_j": 14.6,
+      "cv_percent": 6.43,
+      "duration_s": 3.19
+    },
+    "t3_invariant": {
+      "net_j": 28.6,
+      "cv_percent": 8.33,
+      "duration_s": 5.0
+    },
+    "t4_wait": {
+      "net_j": 21.8,
+      "cv_percent": 3.15,
+      "duration_s": 3.66
+    }
+  },
+  "cells": [
+    {
+      "condition": "bare",
+      "task": "t1_dupcount",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "bare",
+      "task": "t2_transform",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "bare",
+      "task": "t3_invariant",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "bare",
+      "task": "t4_wait",
+      "equivalent": true,
+      "net_j": 4.7,
+      "cv_percent": 10.18,
+      "duration_s": 3.79,
+      "saving_percent": 78.4,
+      "outcome": "measured"
+    },
+    {
+      "condition": "tools",
+      "task": "t1_dupcount",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "tools",
+      "task": "t2_transform",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "tools",
+      "task": "t3_invariant",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "tools",
+      "task": "t4_wait",
+      "equivalent": true,
+      "net_j": 2.4,
+      "cv_percent": 169.57,
+      "duration_s": 3.83,
+      "saving_percent": 89.0,
+      "outcome": "measured"
+    },
+    {
+      "condition": "knowledge",
+      "task": "t1_dupcount",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "knowledge",
+      "task": "t2_transform",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "knowledge",
+      "task": "t3_invariant",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "knowledge",
+      "task": "t4_wait",
+      "equivalent": true,
+      "net_j": 0.0,
+      "cv_percent": null,
+      "duration_s": 3.86,
+      "saving_percent": 100.0,
+      "outcome": "measured"
+    },
+    {
+      "condition": "full",
+      "task": "t1_dupcount",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "full",
+      "task": "t2_transform",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "full",
+      "task": "t3_invariant",
+      "equivalent": true,
+      "net_j": null,
+      "below_floor": true,
+      "outcome": "below_floor",
+      "saving_percent": ">93"
+    },
+    {
+      "condition": "full",
+      "task": "t4_wait",
+      "equivalent": true,
+      "net_j": 2.3,
+      "cv_percent": 23.39,
+      "duration_s": 3.83,
+      "saving_percent": 89.4,
+      "outcome": "measured"
+    }
+  ]
+}

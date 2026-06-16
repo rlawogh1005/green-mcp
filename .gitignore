@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv_clean/
+
+# Build artifacts
+build/
+dist/
+*.whl
+
+# Large binaries downloaded for the measurement spike (not source — fetched on demand).
+# Keep the spike scripts and small result CSVs; exclude the installer and the LHM bundle.
+spike/AMDuProf-*.exe
+spike/LibreHardwareMonitor*.zip
+spike/lhm/
+spike/eula_response.html
+spike/amd_cookies.txt
+
+# OS
+Thumbs.db
+.DS_Store

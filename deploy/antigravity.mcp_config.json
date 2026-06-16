@@ -1,0 +1,10 @@
+{
+  "//": "Google Antigravity — merge the 'green' entry into ~/.gemini/config/mcp_config.json (Settings > Customizations > Open MCP Config, or the MCP store's 'View raw config'). Requires `green-mcp` on PATH.",
+  "mcpServers": {
+    "green": {
+      "command": "green-mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}
