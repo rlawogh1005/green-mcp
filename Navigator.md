@@ -5,6 +5,8 @@
 
 ## Core
 
+- [README.md](README.md) — Public repo readme (what the project is, quick start, honest scope). *Read when: orienting a newcomer or before publishing.*
+- [LICENSE](LICENSE) — MIT. *Set the real copyright holder before publishing.*
 - [CLAUDE.md](CLAUDE.md) — Auto-loaded entry point; forwards to the session protocol. *Read when: never manually — Claude Code loads it for you.*
 - [Green.md](Green.md) — **Product deliverable #2 (router):** shared principles + refactor procedure + routes to the per-axis knowledge. *Read when: changing shared judging rules; always loaded into the agent prompt.*
 - [green/energy.md](green/energy.md) — Power/energy axis: taxonomy + energy-specific notes. *Read when: a power/energy task or changing energy knowledge.*

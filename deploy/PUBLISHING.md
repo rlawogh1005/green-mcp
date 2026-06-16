@@ -1,27 +1,53 @@
-# Publishing green-agent
+# Publishing green-mcp
 
-The wheel builds cleanly (`python -m build`) and installs standalone. Actually shipping it to the
-world needs credentials and git, which this project doesn't have yet (Debt D-1: no git; no PyPI
-account configured) — so these are the steps, not done automatically.
+Path B = GitHub + PyPI. The repo is git-initialized with a clean first commit; the wheel builds and
+installs standalone. What remains needs YOUR credentials — these are the exact steps, not run
+automatically.
 
-## PyPI (so `pipx install green-agent` works for everyone)
+Distribution name is **green-mcp** (`green-agent` is taken on PyPI; `green-mcp` is free and matches
+the command). Change it in `pyproject.toml` `[project].name` before uploading if you prefer another.
 
-1. Pick a final distribution name and confirm it's free on PyPI (`green-agent` may be taken —
-   check, and rename in pyproject.toml if needed, e.g. `green-harness` / `green-mcp`).
-2. `python -m build` → `dist/*.whl` + `dist/*.tar.gz`.
-3. `pipx run twine upload dist/*` with a PyPI API token. Test first on TestPyPI.
+## A. GitHub (do this first — registries and trust depend on it)
 
-## MCP registries (discoverability)
+1. Create an empty repo on GitHub (no README/license — we already have them), e.g. `green-mcp`.
+2. From the project root:
+   ```sh
+   git remote add origin https://github.com/<you>/green-mcp.git
+   git push -u origin main
+   ```
+3. Set the real copyright holder in `LICENSE` (currently "the Green Agent authors") and the author
+   in `pyproject.toml` if you want it on PyPI; commit and push.
 
-Once on PyPI, list it where users find MCP servers:
-- The official MCP server registry / `modelcontextprotocol/servers` directory.
-- Cursor's MCP directory, Smithery, mcp.so, etc. (each has its own submission flow; most read a
-  repo + a server manifest).
+## B. PyPI
 
-## Before publishing — open items (honest)
+1. Create accounts on **TestPyPI** (test.pypi.org) and **PyPI** (pypi.org); enable 2FA; mint an API
+   token on each.
+2. Build (already verified here):
+   ```sh
+   python -m build            # → dist/green_mcp-0.1.0-{whl,tar.gz}
+   ```
+3. Rehearse on TestPyPI, then publish:
+   ```sh
+   pipx run twine upload --repository testpypi dist/*
+   pipx run twine upload dist/*          # real PyPI
+   ```
+4. Verify a clean install:
+   ```sh
+   pipx install green-mcp && green-mcp   # should start a stdio MCP server
+   ```
 
-- Adopt git (Debt D-1) — a published package without version control is reckless.
-- Decide the final name (above).
-- Ideally land at least one real-provider token measurement and one wall-meter energy
-  cross-validation first, so the README's "validated" claims are stronger than "repeatable on one
-  machine" (Debt D-5 and the accuracy-anchor gap).
+## C. MCP registries (discoverability — needs the GitHub repo)
+
+Once on PyPI + GitHub, submit to where people find MCP servers (each has its own flow, generally
+reading the repo + a server manifest):
+- the official MCP server registry / `modelcontextprotocol/servers` directory,
+- Cursor's MCP directory, Smithery, mcp.so.
+
+## Before you publish — honest checklist
+
+- [ ] Final name confirmed (or changed) in pyproject.
+- [ ] Real copyright holder + author set.
+- [ ] Consider landing at least one real-provider token measurement (Debt D-5) and one wall-meter
+      energy cross-validation, so README's "validated" claims are stronger than "repeatable on one
+      machine". Shipping is fine without them as long as the scope note stays honest.
+- [ ] `python -m pytest -q` green (58 tests) on the commit you tag.
