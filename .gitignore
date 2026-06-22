@@ -13,13 +13,11 @@ build/
 dist/
 *.whl
 
-# Large binaries downloaded for the measurement spike (not source — fetched on demand).
-# Keep the spike scripts and small result CSVs; exclude the installer and the LHM bundle.
-spike/AMDuProf-*.exe
-spike/LibreHardwareMonitor*.zip
-spike/lhm/
-spike/eula_response.html
-spike/amd_cookies.txt
+# Local-only development/research artifacts (kept on disk, not shipped in the public repo):
+# machine-specific absolute paths + raw measurement/ablation data. The findings are recorded
+# in docs/Decisions.md; the raw runs are reproducible, not source.
+spike/
+experiments/
 
 # OS
 Thumbs.db

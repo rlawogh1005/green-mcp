@@ -25,6 +25,19 @@ untested measurement code as "working" would violate the measure-not-estimate pr
 interface + detector + AMD backend now (a low-risk re-placement of working code); add and verify
 other backends as hardware becomes available.
 
+## DEC-033 — 2026-06-22 — Pre-public cleanup: untrack dev artifacts, anonymize fixtures
+
+Before making the repo public, scanned for secrets (none — no keys/tokens/emails) and found the OS
+username `jaehokim` embedded in machine-specific absolute paths across dev/research artifacts.
+Chose cleanup (path "B"):
+- Untracked `spike/` and `experiments/` (47 files; `git rm --cached`, kept on local disk) and
+  gitignored them — measurement-spike and ablation scratch with hardcoded paths and raw data, not
+  product source. Findings remain recorded in Decisions; the runs are reproducible.
+- Anonymized the username in the two test fixtures (`tests/fixtures/timechart_*.csv` uProf headers —
+  the parser never reads those header lines, so safe); 58 tests still pass.
+- Updated Navigator to mark spike/experiments as local-only.
+- Verified zero `jaehokim` and zero secrets remain in tracked files. Repo is public-ready.
+
 ## DEC-032 — 2026-06-16 — Git adopted; publishing as GitHub + PyPI (reverses DEC-006)
 
 User chose distribution path B (GitHub + PyPI), which requires reversing the "no git" decision

@@ -3,7 +3,7 @@ AMDPROFILER POWER PROFILE REPORT
 AMDuProfCLI.exe Version 5.3.518.0,
 
 LAUNCHED APPLICATION DETAILS
-Target Path:,C:\Users\jaehokim\AppData\Local\Programs\Python\Python310\python.exe,
+Target Path:,C:\Users\user\AppData\Local\Programs\Python\Python310\python.exe,
 Command Line Arguments:,C:\ga_spike\workload.py ,
 Working Directory:,C:\WINDOWS\system32,
 CPU Core Affinity Mask:,,

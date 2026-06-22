@@ -5,7 +5,7 @@
 
 ## Now
 
-- Nothing in progress. **Git adopted + repo prepared for publishing (DEC-032):** first commit made (101 files, venv/large binaries gitignored), distribution name set to `green-mcp` (green-agent taken on PyPI), MIT LICENSE + root README added, wheel rebuilds as green_mcp-0.1.0. deploy/PUBLISHING.md has the exact GitHub+PyPI steps. Remaining is credentialed and user-only: create GitHub repo + push, PyPI token + twine upload.
+- Nothing in progress. **Repo is public-ready (DEC-033):** scanned clean (no secrets), untracked dev artifacts (spike/, experiments/) and anonymized the username in test fixtures, 58 tests green. The ONLY remaining steps are credentialed and user-only: create the GitHub public repo + push, get a PyPI token + twine upload (commands in deploy/PUBLISHING.md).
 
 ## Last done
 

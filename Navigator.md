@@ -34,7 +34,7 @@
 - [src/green_mcp/power/](src/green_mcp/power/) — **Pluggable power backends (DEC-024/025):** `base.py` (interface), `detect.py` (host → backend), `amd_uprof.py` (verified), `linux_rapl.py` + `macos_powermetrics.py` (written, unverified), `VERIFICATION.md` (on-metal checklist). *Work here when: adding/verifying hardware support — write the backend, unit-test its pure logic, register it, verify on real hardware before flipping `verified`.*
 - [deploy/](deploy/) — **Distribution kit (DEC-031):** per-IDE MCP mount configs (Claude Code/Cursor/Codex/Antigravity), README (install→mount→knowledge), PUBLISHING (PyPI/registry steps). *Read when: mounting the harness in an IDE or publishing.*
 - [tests/](tests/) — Pytest suite, including the DEC-014 seam-enforcement test. *Run `.venv\Scripts\python -m pytest -q` before claiming anything works.*
-- [spike/](spike/) — Measurement spike scripts + raw data (2026-06-12). *Read when: building the power runner; retire after it lands.*
+- `spike/`, `experiments/` — **local-only** (gitignored, not in the public repo, DEC-033): measurement-spike and ablation scripts + raw data with machine-specific paths. Findings live in [docs/Decisions.md](docs/Decisions.md); reproducible, not shipped.
 
 ## Planned (do not create yet — see Roadmap)
 
