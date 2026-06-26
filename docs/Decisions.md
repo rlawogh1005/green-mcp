@@ -25,6 +25,22 @@ untested measurement code as "working" would violate the measure-not-estimate pr
 interface + detector + AMD backend now (a low-risk re-placement of working code); add and verify
 other backends as hardware becomes available.
 
+## DEC-034 — 2026-06-19 — Post-publish hardening (Phase 1): registry manifest, real-code case study
+
+Working the "harden the public release" backlog after publishing to PyPI/GitHub:
+- **ⓐ** LICENSE copyright holder set to `rlawogh1005` (was a placeholder).
+- **ⓑ** MCP registry manifest `server.json` written to verified spec (namespace
+  `io.github.rlawogh1005/green-mcp`, PyPI package, stdio transport) + `deploy/REGISTRY.md` guide.
+  Publishing needs the user's GitHub login (`mcp-publisher`), so it's a documented hand-off.
+- **ⓓ Real-code case study (measured, both sides above the floor)**: manual summation loop vs
+  `sum(range)` at N=150M. Equivalence-verified, then `compare_energy` → original 89.4 J (CV 6.6%)
+  vs green 34.0 J (CV 2.33%), **62.0% saving**, Welch p=0.0018 (< Šidák 0.0253), no escalation.
+  Documented in `docs/case-study-energy.md`. This answers the "only works on toys" doubt with a real
+  measured number on both sides — the rigorous methodology in action.
+- **ⓒ Real-provider token validation (D-5)**: validation script prepared
+  (`C:\ga_spike\validate_tokens_openai.py`, local-only); the user runs it with their own
+  OPENAI_API_KEY (key stays local) and reports the JSON. Pending the user's run.
+
 ## DEC-033 — 2026-06-22 — Pre-public cleanup: untrack dev artifacts, anonymize fixtures
 
 Before making the repo public, scanned for secrets (none — no keys/tokens/emails) and found the OS
