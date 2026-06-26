@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rlawogh1005/green-mcp",
+  "description": "Measure a program's CPU energy (uProf/RAPL/powermetrics) and LLM token usage, and refactor it to be cheaper while preserving behavior — measure, never estimate.",
+  "repository": {
+    "url": "https://github.com/rlawogh1005/green-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "green-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
