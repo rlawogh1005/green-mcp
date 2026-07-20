@@ -23,6 +23,7 @@
 - [docs/Decisions.md](docs/Decisions.md) — Record of decisions and their reasons. *Read when: about to question or revisit why something is the way it is.*
 - [docs/Architecture.md](docs/Architecture.md) — Stack and component map (agent core + static/dynamic/power analyzers). *Read when: starting implementation work, or adding/changing a component.*
 - [docs/case-study-energy.md](docs/case-study-energy.md) — A worked, MEASURED energy case study (62% saving, both sides above the floor, equivalence-gated, Welch verdict). *Read when: showing the methodology works on real code, or for README/marketing evidence.*
+- [docs/Development-History.md](docs/Development-History.md) — The full development-process spec: the phase-by-phase journey (empty dir → published, expert-reviewed package) with decisions and outcomes. *Read when: onboarding to the whole project or reviewing how it evolved.*
 
 ## Code
 
