@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 # Distribution name: green-agent is taken on PyPI; green-mcp is free and matches the command
 # users mount. The import packages (green_mcp, green_agent) and console scripts are unchanged.
 name = "green-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "Pluggable MCP server measuring two efficiency axes — CPU energy (uProf/RAPL/powermetrics) and LLM tokens — and refactoring code to be cheaper while preserving behavior"
 readme = "README.md"
 license = "MIT"

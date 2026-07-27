@@ -5,7 +5,7 @@
 
 ## Now
 
-- **Phase 1 (harden the public release) — one item left (DEC-034/035).** Done: LICENSE holder, MCP registry manifest (server.json) + guide, a MEASURED real-code case study (62% energy saving, p=0.0018), the **token measurer validated against a live provider** (found + fixed two real bugs), and **green-mcp 0.1.1 published to PyPI on 2026-07-27** — verified by installing from PyPI into a clean venv and asserting both fixes are in the served artifact, not just the version number. Pending: push the 0.1.1 commit to GitHub (working tree is dirty), then ⓑ publish to the MCP registry via `mcp-publisher` (needs the user's GitHub login).
+- **Phase 1 (harden the public release) — one item left (DEC-034/035).** Done: LICENSE holder, MCP registry manifest (server.json) + guide, a MEASURED real-code case study (62% energy saving, p=0.0018), the **token measurer validated against a live provider** (found + fixed two real bugs), and **green-mcp published to PyPI on 2026-07-27** (0.1.1, verified by installing from PyPI into a clean venv and asserting both fixes are in the served artifact, not just the version number; GitHub main pushed at 450409e). Pending: **0.1.2** is built and waiting — it adds the registry ownership marker (`mcp-name:`) that the MCP registry requires inside the *published* PyPI description, without which `mcp-publisher publish` is rejected. Next: upload 0.1.2 to PyPI, then ⓑ register via `mcp-publisher` (both need the user's credentials — PyPI token, GitHub login).
 
 ## Last done
 

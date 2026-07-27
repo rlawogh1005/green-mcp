@@ -1,5 +1,7 @@
 # Green Agent
 
+<!-- mcp-name: io.github.rlawogh1005/green-mcp -->
+
 A pluggable **MCP server** that measures two efficiency axes of a program and refactors it to be
 cheaper while preserving behavior:
 

@@ -19,6 +19,10 @@ dist/
 spike/
 experiments/
 
+# Publishing CLI downloaded as a prebuilt binary (deploy/REGISTRY.md)
+mcp-publisher.exe
+mcp-publisher
+
 # Secrets — never commit provider API keys
 .env
 .env.*

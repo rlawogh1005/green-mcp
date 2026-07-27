@@ -44,6 +44,16 @@ and was untracked only by luck.
 Residual (new debt D-6): only an OpenAI-*compatible* provider was exercised, so the Anthropic `usage`
 shape is still fake-upstream-only, and 429/rate-limit behavior remains unverified.
 
+**0.1.2 (same day) — registry ownership marker.** 0.1.1 shipped to PyPI, then reading the registry's
+package-types spec before running `mcp-publisher` revealed a blocker: the registry proves you own a
+PyPI package by finding the literal string `mcp-name: io.github.rlawogh1005/green-mcp` in the package
+README — and it reads the README **as published on PyPI**, not the one on GitHub. Putting it in the
+repo alone does nothing; it has to be inside an uploaded release, and PyPI forbids re-uploading a
+version. So the marker went into `README.md` (HTML comment, top) and the release became 0.1.2.
+Verified by extracting `METADATA`/`PKG-INFO` from the built wheel and sdist and asserting the marker
+is in the description PyPI will actually serve. `deploy/REGISTRY.md` now documents the trap and the
+prebuilt-Windows-binary install (this machine has no pipx/Homebrew/Go).
+
 ## DEC-024 — 2026-06-16 — Power measurement: generalized backend abstraction + hardware detection
 
 Supersedes DEC-023's "graceful degradation = omit energy tools off-AMD". Better: make energy TRAVEL
