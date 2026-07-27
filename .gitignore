@@ -19,6 +19,11 @@ dist/
 spike/
 experiments/
 
+# Secrets — never commit provider API keys
+.env
+.env.*
+!.env.example
+
 # OS
 Thumbs.db
 .DS_Store

@@ -71,8 +71,10 @@ subprocess. There's no cloud, no account, and no LLM key needed for the measurem
 - Numbers from **different backends are not comparable**.
 - Only the **AMD/uProf** backend is validated for repeatability on real hardware; Linux/macOS are
   written and unit-tested but unverified on metal, and no backend is yet cross-validated against a
-  wall power meter. The token measurer is validated against a local fake upstream, not a live
-  provider. These gaps are tracked, not hidden.
+  wall power meter. The token measurer **is** validated against a live provider (NVIDIA NIM,
+  OpenAI-compatible: 5 real calls, streaming and non-streaming, matching the provider's own usage
+  records exactly) — but the Anthropic-shaped `usage` path and rate-limit behavior are still only
+  exercised against a local fake upstream. These gaps are tracked, not hidden.
 
 ## Development
 

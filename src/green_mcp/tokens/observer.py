@@ -35,6 +35,10 @@ def measure_tokens(
     The target must read `base_url_env` for its LLM endpoint (most SDKs do — e.g. ANTHROPIC_BASE_URL,
     OPENAI_BASE_URL). Counts are real provider `usage`, observed non-blockingly. Returns llm_calls,
     input/output/total tokens, plus the target's exit code.
+
+    `upstream` may carry a path prefix — give the endpoint exactly as the provider documents it
+    (`https://integrate.api.nvidia.com/v1` for NVIDIA NIM, `https://api.anthropic.com` for
+    Anthropic); the proxy re-attaches the prefix to every forwarded request.
     """
     argv = split_command(command)
     with TokenProxy(upstream) as proxy:

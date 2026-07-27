@@ -27,8 +27,13 @@
    hardware, batch size, quantization, context length (attention is super-linear), and provider PUE.
    Input (prefill) and output (autoregressive) tokens have different energy-per-token. Report tokens
    as measured usage; if you ever convert to energy/carbon, use a named model's published per-token
-   figure and label it an estimate. The measurer also counts **cache** (creation/read) and
-   **reasoning** tokens separately — these dominate real agent cost and were easy to miss.
+   figure and label it an estimate. The measurer also reports **cache** (creation/read) and
+   **reasoning** tokens as separate line items — these dominate real agent cost and were easy to miss.
+   Read them as a **breakdown, not an addition**: `total = input + output`, and the cache/reasoning
+   figures tell you *what kind* of input/output those were. Providers disagree here — Anthropic
+   reports cache tokens beside `input_tokens`, OpenAI-compatible providers report them inside
+   `prompt_tokens` — so the measurer normalizes both to the breakdown meaning (DEC-035). Summing the
+   line items yourself will over-count.
 
 ## Diagnosis taxonomy — where tokens are wasted, and why
 

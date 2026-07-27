@@ -36,23 +36,39 @@ def test_usage_json_without_usage_is_none():
 
 
 def test_usage_anthropic_cache_tokens():
+    """Anthropic reports the cache buckets BESIDE input_tokens, so full input is the sum."""
     body = json.dumps({"usage": {"input_tokens": 10, "output_tokens": 5,
                                  "cache_creation_input_tokens": 200,
                                  "cache_read_input_tokens": 800}})
     u = usage_from_json(body)
     assert (u.cache_creation_tokens, u.cache_read_tokens) == (200, 800)
-    assert u.total == 10 + 5 + 200 + 800  # cache tokens are billed, so they count
+    assert u.input_tokens == 10 + 200 + 800  # folded in — cache tokens are billed input
+    assert u.total == 1010 + 5
 
 
 def test_usage_openai_reasoning_and_cached_tokens():
+    """OpenAI's cached/reasoning counts are SUBSETS of prompt/completion — adding them
+    would double-count. Real evidence: NVIDIA NIM reports prompt 42 + completion 2 with
+    cached 16, and calls the total 44 (2026-07-27). We must report 44, not 60."""
     body = json.dumps({"usage": {
         "prompt_tokens": 100, "completion_tokens": 60,
         "prompt_tokens_details": {"cached_tokens": 40},
         "completion_tokens_details": {"reasoning_tokens": 50},
     }})
     u = usage_from_json(body)
-    assert u.cache_read_tokens == 40
-    assert u.reasoning_tokens == 50  # surfaced as a separate line item
+    assert u.cache_read_tokens == 40   # visible as a line item...
+    assert u.reasoning_tokens == 50
+    assert u.input_tokens == 100       # ...but NOT added on top of prompt_tokens
+    assert u.total == 160              # not 160 + 40
+
+
+def test_usage_matches_provider_reported_total():
+    """The provider's own `total_tokens` is the ground truth our total must reproduce.
+    This exact body was returned by NVIDIA NIM on 2026-07-27."""
+    usage = {"prompt_tokens": 42, "completion_tokens": 2, "total_tokens": 44,
+             "prompt_tokens_details": {"audio_tokens": None, "cached_tokens": 16}}
+    u = usage_from_json(json.dumps({"usage": usage}))
+    assert u.total == usage["total_tokens"]
 
 
 def test_usage_anthropic_sse_merges_events():
@@ -96,7 +112,14 @@ def _make_upstream(mode: str):
             self.rfile.read(length)
             usage = {"input_tokens": 100, "output_tokens": 25}
 
-            if mode == "json":
+            if mode == "prefixed" and self.path != "/v1/chat/completions":
+                # stands in for a real gateway: the endpoint only exists under its /v1 prefix
+                self.send_response(404)
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
+
+            if mode in ("json", "prefixed"):
                 payload = json.dumps({"id": "msg_fake", "usage": usage}).encode()
                 self.send_response(200)
                 self.send_header("Content-Type", "application/json")
@@ -141,13 +164,13 @@ def fake_upstream():
     server.server_close()
 
 
-def _caller_script(tmp_path, n=1):
+def _caller_script(tmp_path, n=1, path="/v1/messages"):
     target = tmp_path / "caller.py"
     target.write_text(
         "import os, urllib.request\n"
         "base = os.environ['ANTHROPIC_BASE_URL']\n"
         f"for _ in range({n}):\n"
-        "    req = urllib.request.Request(base + '/v1/messages', data=b'{}',\n"
+        f"    req = urllib.request.Request(base + '{path}', data=b'{{}}',\n"
         "        headers={'Content-Type':'application/json'}, method='POST')\n"
         "    urllib.request.urlopen(req).read()\n"
         "print('done')\n"
@@ -197,6 +220,23 @@ def test_measure_tokens_sse_stream(tmp_path):
     try:
         target = _caller_script(tmp_path, n=1)
         report = measure_tokens(f'"{sys.executable}" {target}', upstream=url)
+        assert report["llm_calls"] == 1
+        assert report["input_tokens"] == 100
+        assert report["output_tokens"] == 25
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_measure_tokens_preserves_upstream_path_prefix(tmp_path):
+    """Real OpenAI-compatible endpoints (NVIDIA NIM, most gateways) live under /v1. The target only
+    sees our bare proxy base, so the proxy must re-attach the prefix — otherwise every call 404s and
+    the run reports a confident, wrong 0 tokens."""
+    server, url = _start_upstream("prefixed")
+    try:
+        target = _caller_script(tmp_path, n=1, path="/chat/completions")
+        report = measure_tokens(f'"{sys.executable}" {target}', upstream=url + "/v1")
+        assert report["exit_code"] == 0, "target got a 404 — prefix was dropped"
         assert report["llm_calls"] == 1
         assert report["input_tokens"] == 100
         assert report["output_tokens"] == 25

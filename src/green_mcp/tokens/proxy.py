@@ -15,6 +15,8 @@ Correctness details that earned their keep (third-party review, 2026-06-16):
 - Error path only emits a 502 if no headers were sent yet (otherwise the wire is already committed).
 - In-flight drain: counting happens after delivery, so totals() must wait for outstanding handlers
   or it can miss the target's final call.
+- The upstream's path prefix is preserved (verified against NVIDIA NIM, 2026-07-27) — an upstream
+  of `https://host/v1` must not turn the target's `/chat/completions` into a 404.
 
 Stdlib only (http.server + http.client) — the same path is exercised by the local end-to-end test
 (fake upstream), so the proxy is verifiable without spending API money.
@@ -99,6 +101,10 @@ def _make_handler(upstream: str, agg: _Aggregator):
     up_host = parts.hostname
     up_port = parts.port or (443 if parts.scheme == "https" else 80)
     up_https = parts.scheme != "http"
+    # Many real endpoints live under a path prefix (NVIDIA NIM and most OpenAI-compatible
+    # gateways end in /v1). The target only ever sees our bare http://127.0.0.1:PORT base, so the
+    # prefix has to be re-attached here — dropping it would 404 every call.
+    up_prefix = parts.path.rstrip("/")
 
     class Handler(BaseHTTPRequestHandler):
         protocol_version = "HTTP/1.1"
@@ -119,7 +125,8 @@ def _make_handler(upstream: str, agg: _Aggregator):
 
                 conn_cls = http.client.HTTPSConnection if up_https else http.client.HTTPConnection
                 conn = conn_cls(up_host, up_port, timeout=READ_TIMEOUT_S)
-                conn.request(self.command, self.path, body=req_body, headers=fwd_headers)
+                conn.request(self.command, up_prefix + self.path, body=req_body,
+                             headers=fwd_headers)
                 resp = conn.getresponse()
 
                 self.send_response(resp.status)

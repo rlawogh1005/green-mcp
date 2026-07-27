@@ -3,6 +3,47 @@
 > ADR-lite log. Newest entries at the top. A decision not recorded here was never made.
 > Format: ID, date, decision, reason. Superseded decisions get struck through with a pointer to their replacement.
 
+## DEC-035 — 2026-07-27 — Real-provider token validation (repays D-5); two real bugs found and fixed
+
+Ran the token measurer against a **live LLM provider** for the first time — NVIDIA NIM
+(`https://integrate.api.nvidia.com/v1`, OpenAI-compatible, `meta/llama-3.1-8b-instruct`), driven by
+the real `openai` SDK reading `OPENAI_BASE_URL` exactly as the README claims a measurable target must.
+Ground truth = the `usage` the provider handed the target's own SDK, written to a file by the target
+and compared against Green's independently-parsed totals. Two runs: 3 non-streaming (single JSON body)
+and 2 streaming (SSE). **Both match exactly, including totals** — 3 calls → 132 in / 7 out / 139 total,
+2 calls → 86 / 5 / 91.
+
+The exercise paid for itself twice over — the local fake upstream could not have caught either bug:
+
+1. **The proxy dropped the upstream's path prefix.** `upstream` was parsed for host/port/scheme only,
+   so `https://host/v1` + the client's `/chat/completions` forwarded as `/chat/completions` → 404 on
+   every call, and the run would have reported a confident **0 tokens**. Most real OpenAI-compatible
+   endpoints (NVIDIA NIM, gateways) live under `/v1`, so this made the token axis unusable against
+   almost every real provider. Fixed by re-attaching `urlsplit(upstream).path`; unit-tested with a
+   fake upstream that 404s outside its prefix.
+
+2. **Cached tokens were double-counted.** The two providers mean OPPOSITE things by their cache
+   fields: Anthropic's `input_tokens` **excludes** `cache_read_input_tokens`/`cache_creation_input_tokens`
+   (total input is the sum), while OpenAI's `prompt_tokens` **includes**
+   `prompt_tokens_details.cached_tokens`. We added both unconditionally, so NVIDIA's real 139 tokens
+   were reported as **203 — a 46% over-count**, and every OpenAI-shaped provider was affected.
+   Proven from the provider's own arithmetic: `prompt 42 + completion 2 = total 44` with
+   `cached_tokens: 16`, so cached is inside prompt.
+
+   Fixed by normalizing to **one** meaning: `input_tokens` is the FULL input, and cache_creation /
+   cache_read / reasoning are a **breakdown** of it, never an addition — the same treatment
+   `reasoning_tokens` already got. So `total = input + output`, which is exactly what the provider
+   calls the total. Anthropic's numbers are folded in at parse time and its totals are unchanged;
+   OpenAI-shaped numbers stop being inflated. Regression tests pin both shapes plus the real NVIDIA body.
+
+Version bumped **0.1.0 → 0.1.1** (`pyproject.toml`, `server.json`): the published 0.1.0 reports
+inflated token totals against every OpenAI-compatible provider, which is a measurement lie and the
+one thing this project must not ship. Also added `.env` to `.gitignore` — it held a real provider key
+and was untracked only by luck.
+
+Residual (new debt D-6): only an OpenAI-*compatible* provider was exercised, so the Anthropic `usage`
+shape is still fake-upstream-only, and 429/rate-limit behavior remains unverified.
+
 ## DEC-024 — 2026-06-16 — Power measurement: generalized backend abstraction + hardware detection
 
 Supersedes DEC-023's "graceful degradation = omit energy tools off-AMD". Better: make energy TRAVEL

@@ -11,6 +11,14 @@ Shapes handled:
                         prompt_tokens_details.cached_tokens,
                         completion_tokens_details.reasoning_tokens}
 Both transports: a single JSON body, and an SSE (streaming) body where usage spans events.
+
+The two providers mean OPPOSITE things by their cache fields, and getting this wrong
+over-counts (verified against NVIDIA NIM, 2026-07-27 — it reported 139 real tokens as 203):
+  - Anthropic's `input_tokens` EXCLUDES the cache buckets — total input is the sum of all three.
+  - OpenAI's `prompt_tokens` INCLUDES `cached_tokens` — adding it again double-counts.
+So we normalize to one meaning: `input_tokens` is the FULL input, and every other field
+(cache_creation, cache_read, reasoning) is a BREAKDOWN of it, never an addition.
+Hence `total = input + output` — the same number the provider itself calls the total.
 """
 
 from __future__ import annotations
@@ -29,9 +37,9 @@ class Usage:
 
     @property
     def total(self) -> int:
-        # billable surface: every token the provider charged for
-        return (self.input_tokens + self.output_tokens
-                + self.cache_creation_tokens + self.cache_read_tokens)
+        # input_tokens is the full input (cache buckets are a breakdown of it, not an addition),
+        # and reasoning is a breakdown of output — so the billable surface is just the two.
+        return self.input_tokens + self.output_tokens
 
     def __add__(self, other: "Usage") -> "Usage":
         return Usage(
@@ -43,25 +51,36 @@ class Usage:
         )
 
 
+_ANTHROPIC_KEYS = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")
+
+
 def _norm(u: dict) -> Usage | None:
     """Normalize one provider `usage` object. None if it carries no token fields."""
     if not isinstance(u, dict):
         return None
     inp = u.get("input_tokens", u.get("prompt_tokens"))
     out = u.get("output_tokens", u.get("completion_tokens"))
-    cache_create = u.get("cache_creation_input_tokens", 0) or 0
-    cache_read = u.get("cache_read_input_tokens")
-    if cache_read is None:  # OpenAI nests cached tokens under prompt_tokens_details
+    reported_input = inp is not None  # before folding, which makes inp an int either way
+
+    if any(k in u for k in _ANTHROPIC_KEYS):
+        # Anthropic: the cache buckets sit BESIDE input_tokens — fold them in to get full input.
+        cache_create = int(u.get("cache_creation_input_tokens") or 0)
+        cache_read = int(u.get("cache_read_input_tokens") or 0)
+        inp = int(inp or 0) + cache_create + cache_read
+    else:
+        # OpenAI: prompt_tokens already contains the cached ones — take it as-is.
+        cache_create = 0
         details = u.get("prompt_tokens_details")
-        cache_read = (details or {}).get("cached_tokens", 0) if isinstance(details, dict) else 0
+        cache_read = int((details or {}).get("cached_tokens") or 0) if isinstance(details, dict) else 0
+        inp = None if inp is None else int(inp)
+
     reasoning = 0
     out_details = u.get("completion_tokens_details")
     if isinstance(out_details, dict):
         reasoning = out_details.get("reasoning_tokens", 0) or 0
-    if inp is None and out is None and not cache_create and not cache_read:
+    if not reported_input and out is None and not cache_create and not cache_read:
         return None
-    return Usage(int(inp or 0), int(out or 0), int(cache_create or 0),
-                 int(cache_read or 0), int(reasoning or 0))
+    return Usage(int(inp or 0), int(out or 0), cache_create, cache_read, int(reasoning or 0))
 
 
 def usage_from_json(body: bytes | str) -> Usage | None:

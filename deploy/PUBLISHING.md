@@ -22,18 +22,25 @@ the command). Change it in `pyproject.toml` `[project].name` before uploading if
 
 1. Create accounts on **TestPyPI** (test.pypi.org) and **PyPI** (pypi.org); enable 2FA; mint an API
    token on each.
-2. Build (already verified here):
-   ```sh
-   python -m build            # → dist/green_mcp-0.1.0-{whl,tar.gz}
+2. Build. **Delete `dist/` AND `build/` first** — setuptools reuses `build\lib`, so a stale one can
+   ship pre-fix code in an otherwise correctly-versioned wheel:
+   ```powershell
+   Remove-Item -Recurse -Force dist, build -ErrorAction SilentlyContinue
+   .venv\Scripts\python -m build            # → dist/green_mcp-<version>-{whl,tar.gz}
+   .venv\Scripts\python -m twine check dist/*
    ```
-3. Rehearse on TestPyPI, then publish:
-   ```sh
-   pipx run twine upload --repository testpypi dist/*
-   pipx run twine upload dist/*          # real PyPI
+3. Rehearse on TestPyPI, then publish (`pip install twine` into the venv first — this machine has no
+   `pipx`, so the `pipx run twine` form in older notes fails with CommandNotFoundException):
+   ```powershell
+   .venv\Scripts\python -m twine upload --repository testpypi dist/*
+   .venv\Scripts\python -m twine upload dist/*          # real PyPI
    ```
-4. Verify a clean install:
-   ```sh
-   pipx install green-mcp && green-mcp   # should start a stdio MCP server
+   Credentials: username `__token__`, password = the `pypi-…` API token (TestPyPI and PyPI issue
+   separate tokens — a PyPI token will not authenticate against TestPyPI).
+4. Verify a clean install (venv, since there's no pipx):
+   ```powershell
+   python -m venv $env:TEMP\gmcp; & $env:TEMP\gmcp\Scripts\pip install green-mcp
+   & $env:TEMP\gmcp\Scripts\green-mcp    # stdio MCP server: silence = working; Ctrl+C to stop
    ```
 
 ## C. MCP registries (discoverability — needs the GitHub repo)
@@ -47,7 +54,9 @@ reading the repo + a server manifest):
 
 - [ ] Final name confirmed (or changed) in pyproject.
 - [ ] Real copyright holder + author set.
-- [ ] Consider landing at least one real-provider token measurement (Debt D-5) and one wall-meter
-      energy cross-validation, so README's "validated" claims are stronger than "repeatable on one
-      machine". Shipping is fine without them as long as the scope note stays honest.
-- [ ] `python -m pytest -q` green (58 tests) on the commit you tag.
+- [x] Real-provider token measurement landed 2026-07-27 (NVIDIA NIM, DEC-035). A wall-meter energy
+      cross-validation is still outstanding — the README scope note says so.
+- [ ] `python -m pytest -q` green (60 tests) on the commit you tag.
+- [ ] **Re-publish 0.1.1.** Published 0.1.0 over-reports tokens against every OpenAI-compatible
+      provider (cached-token double-count, DEC-035). Rebuild `dist/` before uploading — stale
+      `0.1.0` artifacts there will be rejected by PyPI as already-existing files.
